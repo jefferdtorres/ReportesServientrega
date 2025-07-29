@@ -1,0 +1,470 @@
+<GuiasRespuesta>
+  <xs:schema id="NewDataSet" xmlns="" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xs:element name="NewDataSet" msdata:IsDataSet="true" msdata:UseCurrentLocale="true">
+      <xs:complexType>
+        <xs:choice minOccurs="0" maxOccurs="unbounded">
+          <xs:element name="EstadosGuias">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="Guia" type="xs:decimal" minOccurs="0" />
+                <xs:element name="IdEstadoEnvio" type="xs:unsignedByte" minOccurs="0" />
+                <xs:element name="Estado_Envio" type="xs:string" minOccurs="0" />
+                <xs:element name="Fecha_Entrega" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="Novedad" type="xs:string" minOccurs="0" />
+                <xs:element name="IdDocumentoCliente" type="xs:string" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+        </xs:choice>
+      </xs:complexType>
+    </xs:element>
+  </xs:schema>
+  <diffgr:diffgram xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" xmlns:diffgr="urn:schemas-microsoft-com:xml-diffgram-v1">
+    <NewDataSet xmlns="">
+      <EstadosGuias diffgr:id="EstadosGuias1" msdata:rowOrder="0">
+        <Guia>2268443808</Guia>
+        <Novedad>La guía no ha sido movilizada</Novedad>
+        <IdDocumentoCliente>Alkomprar Mayorca El</IdDocumentoCliente>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias2" msdata:rowOrder="1">
+        <Guia>2268443809</Guia>
+        <Novedad>La guía no ha sido movilizada</Novedad>
+        <IdDocumentoCliente>Alkomprar Molinos Ne</IdDocumentoCliente>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias3" msdata:rowOrder="2">
+        <Guia>2268443810</Guia>
+        <Novedad>La guía no ha sido movilizada</Novedad>
+        <IdDocumentoCliente>Alkomprar Monteria J</IdDocumentoCliente>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias4" msdata:rowOrder="3">
+        <Guia>2268443832</Guia>
+        <Novedad>La guía no ha sido movilizada</Novedad>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias5" msdata:rowOrder="4">
+        <Guia>2268443811</Guia>
+        <Novedad>La guía no ha sido movilizada</Novedad>
+        <IdDocumentoCliente>Alkomprar Piedecuest</IdDocumentoCliente>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias6" msdata:rowOrder="5">
+        <Guia>2268443812</Guia>
+        <Novedad>La guía no ha sido movilizada</Novedad>
+        <IdDocumentoCliente>Alkomprar Rionegro L</IdDocumentoCliente>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias7" msdata:rowOrder="6">
+        <Guia>2268443813</Guia>
+        <Novedad>La guía no ha sido movilizada</Novedad>
+        <IdDocumentoCliente>Alkomprar Valledupar</IdDocumentoCliente>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias8" msdata:rowOrder="7">
+        <Guia>2268443815</Guia>
+        <Novedad>La guía no ha sido movilizada</Novedad>
+        <IdDocumentoCliente>Brayan Leandro Muñoz</IdDocumentoCliente>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias9" msdata:rowOrder="8">
+        <Guia>2268443814</Guia>
+        <Novedad>La guía no ha sido movilizada</Novedad>
+        <IdDocumentoCliente>Anderson Fabian Miss</IdDocumentoCliente>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias10" msdata:rowOrder="9">
+        <Guia>2268443870</Guia>
+        <Novedad>La guía no ha sido movilizada</Novedad>
+        <IdDocumentoCliente xml:space="preserve">                    </IdDocumentoCliente>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias11" msdata:rowOrder="10">
+        <Guia>2268443880</Guia>
+        <Novedad>La guía no ha sido movilizada</Novedad>
+        <IdDocumentoCliente xml:space="preserve">                    </IdDocumentoCliente>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias12" msdata:rowOrder="11">
+        <Guia>2268443816</Guia>
+        <Novedad>La guía no ha sido movilizada</Novedad>
+        <IdDocumentoCliente>Diana Marcela  Pinzo</IdDocumentoCliente>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias13" msdata:rowOrder="12">
+        <Guia>2268443818</Guia>
+        <Novedad>La guía no ha sido movilizada</Novedad>
+        <IdDocumentoCliente>Jeferson Alberto Sal</IdDocumentoCliente>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias14" msdata:rowOrder="13">
+        <Guia>2268443817</Guia>
+        <Novedad>La guía no ha sido movilizada</Novedad>
+        <IdDocumentoCliente>Jaime Alonso Ibarra </IdDocumentoCliente>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias15" msdata:rowOrder="14">
+        <Guia>2268443796</Guia>
+        <Novedad>La guía no ha sido movilizada</Novedad>
+        <IdDocumentoCliente>Jesus David Banguero</IdDocumentoCliente>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias16" msdata:rowOrder="15">
+        <Guia>2268443868</Guia>
+        <Novedad>La guía no ha sido movilizada</Novedad>
+        <IdDocumentoCliente xml:space="preserve">                    </IdDocumentoCliente>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias17" msdata:rowOrder="16">
+        <Guia>2268443884</Guia>
+        <Novedad>La guía no ha sido movilizada</Novedad>
+        <IdDocumentoCliente xml:space="preserve">                    </IdDocumentoCliente>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias18" msdata:rowOrder="17">
+        <Guia>2268443819</Guia>
+        <Novedad>La guía no ha sido movilizada</Novedad>
+        <IdDocumentoCliente>Jonathan Zuluaga Guz</IdDocumentoCliente>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias19" msdata:rowOrder="18">
+        <Guia>2268443877</Guia>
+        <Novedad>La guía no ha sido movilizada</Novedad>
+        <IdDocumentoCliente xml:space="preserve">                    </IdDocumentoCliente>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias20" msdata:rowOrder="19">
+        <Guia>2268443821</Guia>
+        <Novedad>La guía no ha sido movilizada</Novedad>
+        <IdDocumentoCliente>Juan Fernando Hoyos </IdDocumentoCliente>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias21" msdata:rowOrder="20">
+        <Guia>2268443820</Guia>
+        <Novedad>La guía no ha sido movilizada</Novedad>
+        <IdDocumentoCliente>Jose Vicente diaz   </IdDocumentoCliente>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias22" msdata:rowOrder="21">
+        <Guia>2268443882</Guia>
+        <Novedad>La guía no ha sido movilizada</Novedad>
+        <IdDocumentoCliente xml:space="preserve">                    </IdDocumentoCliente>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias23" msdata:rowOrder="22">
+        <Guia>2268443881</Guia>
+        <Novedad>La guía no ha sido movilizada</Novedad>
+        <IdDocumentoCliente xml:space="preserve">                    </IdDocumentoCliente>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias24" msdata:rowOrder="23">
+        <Guia>2268443822</Guia>
+        <Novedad>La guía no ha sido movilizada</Novedad>
+        <IdDocumentoCliente>Leyner Eftid Victori</IdDocumentoCliente>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias25" msdata:rowOrder="24">
+        <Guia>2268443869</Guia>
+        <Novedad>La guía no ha sido movilizada</Novedad>
+        <IdDocumentoCliente xml:space="preserve">                    </IdDocumentoCliente>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias26" msdata:rowOrder="25">
+        <Guia>2268443878</Guia>
+        <Novedad>La guía no ha sido movilizada</Novedad>
+        <IdDocumentoCliente xml:space="preserve">                    </IdDocumentoCliente>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias27" msdata:rowOrder="26">
+        <Guia>2268443823</Guia>
+        <Novedad>La guía no ha sido movilizada</Novedad>
+        <IdDocumentoCliente>Manuel Leonardo Silv</IdDocumentoCliente>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias28" msdata:rowOrder="27">
+        <Guia>2268443879</Guia>
+        <Novedad>La guía no ha sido movilizada</Novedad>
+        <IdDocumentoCliente xml:space="preserve">                    </IdDocumentoCliente>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias29" msdata:rowOrder="28">
+        <Guia>2268443824</Guia>
+        <Novedad>La guía no ha sido movilizada</Novedad>
+        <IdDocumentoCliente>METRO LIBERTADORES J</IdDocumentoCliente>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias30" msdata:rowOrder="29">
+        <Guia>2268443871</Guia>
+        <Novedad>La guía no ha sido movilizada</Novedad>
+        <IdDocumentoCliente xml:space="preserve">                    </IdDocumentoCliente>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias31" msdata:rowOrder="30">
+        <Guia>2268443872</Guia>
+        <Novedad>La guía no ha sido movilizada</Novedad>
+        <IdDocumentoCliente xml:space="preserve">                    </IdDocumentoCliente>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias32" msdata:rowOrder="31">
+        <Guia>2268443826</Guia>
+        <Novedad>La guía no ha sido movilizada</Novedad>
+        <IdDocumentoCliente>Norma Alejandra Gali</IdDocumentoCliente>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias33" msdata:rowOrder="32">
+        <Guia>2268443825</Guia>
+        <Novedad>La guía no ha sido movilizada</Novedad>
+        <IdDocumentoCliente>METRO MONTERIA Loren</IdDocumentoCliente>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias34" msdata:rowOrder="33">
+        <Guia>2268443827</Guia>
+        <Novedad>La guía no ha sido movilizada</Novedad>
+        <IdDocumentoCliente>OM ALKOSTO GRAN PLAZ</IdDocumentoCliente>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias35" msdata:rowOrder="34">
+        <Guia>2268443875</Guia>
+        <Novedad>La guía no ha sido movilizada</Novedad>
+        <IdDocumentoCliente xml:space="preserve">                    </IdDocumentoCliente>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias36" msdata:rowOrder="35">
+        <Guia>2268443828</Guia>
+        <Novedad>La guía no ha sido movilizada</Novedad>
+        <IdDocumentoCliente>OM ALKOSTO TUQUERRES</IdDocumentoCliente>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias37" msdata:rowOrder="36">
+        <Guia>2268443883</Guia>
+        <Novedad>La guía no ha sido movilizada</Novedad>
+        <IdDocumentoCliente xml:space="preserve">                    </IdDocumentoCliente>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias38" msdata:rowOrder="37">
+        <Guia>2268443829</Guia>
+        <Novedad>La guía no ha sido movilizada</Novedad>
+        <IdDocumentoCliente>Ricardo Adrian Rinco</IdDocumentoCliente>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias39" msdata:rowOrder="38">
+        <Guia>2268443874</Guia>
+        <Novedad>La guía no ha sido movilizada</Novedad>
+        <IdDocumentoCliente xml:space="preserve">                    </IdDocumentoCliente>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias40" msdata:rowOrder="39">
+        <Guia>2268443830</Guia>
+        <Novedad>La guía no ha sido movilizada</Novedad>
+        <IdDocumentoCliente>Tatiana Arispizabal </IdDocumentoCliente>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias41" msdata:rowOrder="40">
+        <Guia>2268443876</Guia>
+        <Novedad>La guía no ha sido movilizada</Novedad>
+        <IdDocumentoCliente xml:space="preserve">                    </IdDocumentoCliente>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias42" msdata:rowOrder="41">
+        <Guia>2268443831</Guia>
+        <Novedad>La guía no ha sido movilizada</Novedad>
+        <IdDocumentoCliente>Yenny Karina Ramirez</IdDocumentoCliente>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias43" msdata:rowOrder="42">
+        <Guia>2268443961</Guia>
+        <Novedad>La guía no ha sido movilizada</Novedad>
+        <IdDocumentoCliente xml:space="preserve">                    </IdDocumentoCliente>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias44" msdata:rowOrder="43">
+        <Guia>2268443959</Guia>
+        <Novedad>La guía no ha sido movilizada</Novedad>
+        <IdDocumentoCliente xml:space="preserve">                    </IdDocumentoCliente>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias45" msdata:rowOrder="44">
+        <Guia>2268443960</Guia>
+        <Novedad>La guía no ha sido movilizada</Novedad>
+        <IdDocumentoCliente xml:space="preserve">                    </IdDocumentoCliente>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias46" msdata:rowOrder="45">
+        <Guia>2268443957</Guia>
+        <Novedad>La guía no ha sido movilizada</Novedad>
+        <IdDocumentoCliente xml:space="preserve">                    </IdDocumentoCliente>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias47" msdata:rowOrder="46">
+        <Guia>2268443958</Guia>
+        <Novedad>La guía no ha sido movilizada</Novedad>
+        <IdDocumentoCliente xml:space="preserve">                    </IdDocumentoCliente>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias48" msdata:rowOrder="47">
+        <Guia>2268443956</Guia>
+        <Novedad>La guía no ha sido movilizada</Novedad>
+        <IdDocumentoCliente xml:space="preserve">                    </IdDocumentoCliente>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias49" msdata:rowOrder="48">
+        <Guia>2268443962</Guia>
+        <Novedad>La guía no ha sido movilizada</Novedad>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias50" msdata:rowOrder="49">
+        <Guia>2268443963</Guia>
+        <Novedad>La guía no ha sido movilizada</Novedad>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias51" msdata:rowOrder="50">
+        <Guia>2268443965</Guia>
+        <Novedad>La guía no ha sido movilizada</Novedad>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias52" msdata:rowOrder="51">
+        <Guia>2268443964</Guia>
+        <Novedad>La guía no ha sido movilizada</Novedad>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias53" msdata:rowOrder="52">
+        <Guia>2268443966</Guia>
+        <Novedad>La guía no ha sido movilizada</Novedad>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias54" msdata:rowOrder="53">
+        <Guia>2268443140</Guia>
+        <Novedad>La guía no ha sido movilizada</Novedad>
+        <IdDocumentoCliente xml:space="preserve">                    </IdDocumentoCliente>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias55" msdata:rowOrder="54">
+        <Guia>2268443932</Guia>
+        <Novedad>La guía no ha sido movilizada</Novedad>
+        <IdDocumentoCliente xml:space="preserve">                    </IdDocumentoCliente>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias56" msdata:rowOrder="55">
+        <Guia>2268443127</Guia>
+        <Novedad>La guía no ha sido movilizada</Novedad>
+        <IdDocumentoCliente xml:space="preserve">                    </IdDocumentoCliente>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias57" msdata:rowOrder="56">
+        <Guia>2268443930</Guia>
+        <Novedad>La guía no ha sido movilizada</Novedad>
+        <IdDocumentoCliente xml:space="preserve">                    </IdDocumentoCliente>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias58" msdata:rowOrder="57">
+        <Guia>2268443954</Guia>
+        <Novedad>La guía no ha sido movilizada</Novedad>
+        <IdDocumentoCliente>R20                 </IdDocumentoCliente>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias59" msdata:rowOrder="58">
+        <Guia>2268443931</Guia>
+        <Novedad>La guía no ha sido movilizada</Novedad>
+        <IdDocumentoCliente xml:space="preserve">                    </IdDocumentoCliente>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias60" msdata:rowOrder="59">
+        <Guia>2268443095</Guia>
+        <Novedad>La guía no ha sido movilizada</Novedad>
+        <IdDocumentoCliente xml:space="preserve">                    </IdDocumentoCliente>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias61" msdata:rowOrder="60">
+        <Guia>2268443113</Guia>
+        <Novedad>La guía no ha sido movilizada</Novedad>
+        <IdDocumentoCliente xml:space="preserve">                    </IdDocumentoCliente>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias62" msdata:rowOrder="61">
+        <Guia>2268443894</Guia>
+        <Novedad>La guía no ha sido movilizada</Novedad>
+        <IdDocumentoCliente xml:space="preserve">                    </IdDocumentoCliente>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias63" msdata:rowOrder="62">
+        <Guia>2268443124</Guia>
+        <Novedad>La guía no ha sido movilizada</Novedad>
+        <IdDocumentoCliente xml:space="preserve">                    </IdDocumentoCliente>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias64" msdata:rowOrder="63">
+        <Guia>2268443126</Guia>
+        <Novedad>La guía no ha sido movilizada</Novedad>
+        <IdDocumentoCliente xml:space="preserve">                    </IdDocumentoCliente>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias65" msdata:rowOrder="64">
+        <Guia>2268443929</Guia>
+        <Novedad>La guía no ha sido movilizada</Novedad>
+        <IdDocumentoCliente xml:space="preserve">                    </IdDocumentoCliente>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias66" msdata:rowOrder="65">
+        <Guia>2268443886</Guia>
+        <Novedad>La guía no ha sido movilizada</Novedad>
+        <IdDocumentoCliente xml:space="preserve">                    </IdDocumentoCliente>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias67" msdata:rowOrder="66">
+        <Guia>2268443887</Guia>
+        <Novedad>La guía no ha sido movilizada</Novedad>
+        <IdDocumentoCliente xml:space="preserve">                    </IdDocumentoCliente>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias68" msdata:rowOrder="67">
+        <Guia>2268443927</Guia>
+        <Novedad>La guía no ha sido movilizada</Novedad>
+        <IdDocumentoCliente xml:space="preserve">                    </IdDocumentoCliente>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias69" msdata:rowOrder="68">
+        <Guia>2268441537</Guia>
+        <Novedad>La guía no ha sido movilizada</Novedad>
+        <IdDocumentoCliente xml:space="preserve">                    </IdDocumentoCliente>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias70" msdata:rowOrder="69">
+        <Guia>2268440871</Guia>
+        <Novedad>La guía no ha sido movilizada</Novedad>
+        <IdDocumentoCliente xml:space="preserve">                    </IdDocumentoCliente>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias71" msdata:rowOrder="70">
+        <Guia>2268443106</Guia>
+        <Novedad>La guía no ha sido movilizada</Novedad>
+        <IdDocumentoCliente xml:space="preserve">                    </IdDocumentoCliente>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias72" msdata:rowOrder="71">
+        <Guia>2268443885</Guia>
+        <Novedad>La guía no ha sido movilizada</Novedad>
+        <IdDocumentoCliente xml:space="preserve">                    </IdDocumentoCliente>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias73" msdata:rowOrder="72">
+        <Guia>2268443617</Guia>
+        <Novedad>La guía no ha sido movilizada</Novedad>
+        <IdDocumentoCliente xml:space="preserve">                    </IdDocumentoCliente>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias74" msdata:rowOrder="73">
+        <Guia>2268441542</Guia>
+        <Novedad>La guía no ha sido movilizada</Novedad>
+        <IdDocumentoCliente xml:space="preserve">                    </IdDocumentoCliente>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias75" msdata:rowOrder="74">
+        <Guia>2268443934</Guia>
+        <Novedad>La guía no ha sido movilizada</Novedad>
+        <IdDocumentoCliente xml:space="preserve">                    </IdDocumentoCliente>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias76" msdata:rowOrder="75">
+        <Guia>2268443888</Guia>
+        <Novedad>La guía no ha sido movilizada</Novedad>
+        <IdDocumentoCliente xml:space="preserve">                    </IdDocumentoCliente>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias77" msdata:rowOrder="76">
+        <Guia>2268443889</Guia>
+        <Novedad>La guía no ha sido movilizada</Novedad>
+        <IdDocumentoCliente xml:space="preserve">                    </IdDocumentoCliente>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias78" msdata:rowOrder="77">
+        <Guia>2268443896</Guia>
+        <Novedad>La guía no ha sido movilizada</Novedad>
+        <IdDocumentoCliente xml:space="preserve">                    </IdDocumentoCliente>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias79" msdata:rowOrder="78">
+        <Guia>2268443891</Guia>
+        <Novedad>La guía no ha sido movilizada</Novedad>
+        <IdDocumentoCliente xml:space="preserve">                    </IdDocumentoCliente>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias80" msdata:rowOrder="79">
+        <Guia>2268443908</Guia>
+        <Novedad>La guía no ha sido movilizada</Novedad>
+        <IdDocumentoCliente xml:space="preserve">                    </IdDocumentoCliente>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias81" msdata:rowOrder="80">
+        <Guia>2268443892</Guia>
+        <Novedad>La guía no ha sido movilizada</Novedad>
+        <IdDocumentoCliente xml:space="preserve">                    </IdDocumentoCliente>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias82" msdata:rowOrder="81">
+        <Guia>2268443895</Guia>
+        <Novedad>La guía no ha sido movilizada</Novedad>
+        <IdDocumentoCliente xml:space="preserve">                    </IdDocumentoCliente>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias83" msdata:rowOrder="82">
+        <Guia>2268443893</Guia>
+        <Novedad>La guía no ha sido movilizada</Novedad>
+        <IdDocumentoCliente xml:space="preserve">                    </IdDocumentoCliente>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias84" msdata:rowOrder="83">
+        <Guia>2268443890</Guia>
+        <Novedad>La guía no ha sido movilizada</Novedad>
+        <IdDocumentoCliente xml:space="preserve">                    </IdDocumentoCliente>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias85" msdata:rowOrder="84">
+        <Guia>2268443914</Guia>
+        <Novedad>La guía no ha sido movilizada</Novedad>
+        <IdDocumentoCliente xml:space="preserve">                    </IdDocumentoCliente>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias86" msdata:rowOrder="85">
+        <Guia>2268443897</Guia>
+        <Novedad>La guía no ha sido movilizada</Novedad>
+        <IdDocumentoCliente xml:space="preserve">                    </IdDocumentoCliente>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias87" msdata:rowOrder="86">
+        <Guia>2268443899</Guia>
+        <Novedad>La guía no ha sido movilizada</Novedad>
+        <IdDocumentoCliente xml:space="preserve">                    </IdDocumentoCliente>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias88" msdata:rowOrder="87">
+        <Guia>2268443898</Guia>
+        <Novedad>La guía no ha sido movilizada</Novedad>
+        <IdDocumentoCliente xml:space="preserve">                    </IdDocumentoCliente>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias89" msdata:rowOrder="88">
+        <Guia>2268443909</Guia>
+        <Novedad>La guía no ha sido movilizada</Novedad>
+        <IdDocumentoCliente xml:space="preserve">                    </IdDocumentoCliente>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias90" msdata:rowOrder="89">
+        <Guia>2268443923</Guia>
+        <Novedad>La guía no ha sido movilizada</Novedad>
+        <IdDocumentoCliente xml:space="preserve">                    </IdDocumentoCliente>
+      </EstadosGuias>
+    </NewDataSet>
+  </diffgr:diffgram>
+</GuiasRespuesta>

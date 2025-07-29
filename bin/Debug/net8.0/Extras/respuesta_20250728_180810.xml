@@ -1,0 +1,209 @@
+<GuiasRespuesta>
+  <xs:schema id="NewDataSet" xmlns="" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xs:element name="NewDataSet" msdata:IsDataSet="true" msdata:UseCurrentLocale="true">
+      <xs:complexType>
+        <xs:choice minOccurs="0" maxOccurs="unbounded">
+          <xs:element name="EstadosGuias">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="Guia" type="xs:decimal" minOccurs="0" />
+                <xs:element name="IdEstadoEnvio" type="xs:unsignedByte" minOccurs="0" />
+                <xs:element name="Estado_Envio" type="xs:string" minOccurs="0" />
+                <xs:element name="Fecha_Entrega" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="Novedad" type="xs:string" minOccurs="0" />
+                <xs:element name="IdDocumentoCliente" type="xs:string" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+        </xs:choice>
+      </xs:complexType>
+    </xs:element>
+  </xs:schema>
+  <diffgr:diffgram xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" xmlns:diffgr="urn:schemas-microsoft-com:xml-diffgram-v1">
+    <NewDataSet xmlns="">
+      <EstadosGuias diffgr:id="EstadosGuias1" msdata:rowOrder="0">
+        <Guia>2268443921</Guia>
+        <Novedad>La guía no ha sido movilizada</Novedad>
+        <IdDocumentoCliente xml:space="preserve">                    </IdDocumentoCliente>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias2" msdata:rowOrder="1">
+        <Guia>2268443917</Guia>
+        <Novedad>La guía no ha sido movilizada</Novedad>
+        <IdDocumentoCliente xml:space="preserve">                    </IdDocumentoCliente>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias3" msdata:rowOrder="2">
+        <Guia>2268443919</Guia>
+        <Novedad>La guía no ha sido movilizada</Novedad>
+        <IdDocumentoCliente xml:space="preserve">                    </IdDocumentoCliente>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias4" msdata:rowOrder="3">
+        <Guia>2268443918</Guia>
+        <Novedad>La guía no ha sido movilizada</Novedad>
+        <IdDocumentoCliente xml:space="preserve">                    </IdDocumentoCliente>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias5" msdata:rowOrder="4">
+        <Guia>2268443935</Guia>
+        <Novedad>La guía no ha sido movilizada</Novedad>
+        <IdDocumentoCliente>R04                 </IdDocumentoCliente>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias6" msdata:rowOrder="5">
+        <Guia>2268443942</Guia>
+        <Novedad>La guía no ha sido movilizada</Novedad>
+        <IdDocumentoCliente>R17                 </IdDocumentoCliente>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias7" msdata:rowOrder="6">
+        <Guia>2268443939</Guia>
+        <Novedad>La guía no ha sido movilizada</Novedad>
+        <IdDocumentoCliente>R07                 </IdDocumentoCliente>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias8" msdata:rowOrder="7">
+        <Guia>2268443938</Guia>
+        <Novedad>La guía no ha sido movilizada</Novedad>
+        <IdDocumentoCliente>R03                 </IdDocumentoCliente>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias9" msdata:rowOrder="8">
+        <Guia>2268443955</Guia>
+        <Novedad>La guía no ha sido movilizada</Novedad>
+        <IdDocumentoCliente>R21                 </IdDocumentoCliente>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias10" msdata:rowOrder="9">
+        <Guia>2268443937</Guia>
+        <Novedad>La guía no ha sido movilizada</Novedad>
+        <IdDocumentoCliente>R09                 </IdDocumentoCliente>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias11" msdata:rowOrder="10">
+        <Guia>2268443953</Guia>
+        <Novedad>La guía no ha sido movilizada</Novedad>
+        <IdDocumentoCliente>R19                 </IdDocumentoCliente>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias12" msdata:rowOrder="11">
+        <Guia>2268443948</Guia>
+        <Novedad>La guía no ha sido movilizada</Novedad>
+        <IdDocumentoCliente>R06                 </IdDocumentoCliente>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias13" msdata:rowOrder="12">
+        <Guia>2268443943</Guia>
+        <Novedad>La guía no ha sido movilizada</Novedad>
+        <IdDocumentoCliente>R14                 </IdDocumentoCliente>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias14" msdata:rowOrder="13">
+        <Guia>2268443941</Guia>
+        <Novedad>La guía no ha sido movilizada</Novedad>
+        <IdDocumentoCliente>R12                 </IdDocumentoCliente>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias15" msdata:rowOrder="14">
+        <Guia>2268443940</Guia>
+        <Novedad>La guía no ha sido movilizada</Novedad>
+        <IdDocumentoCliente>R10                 </IdDocumentoCliente>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias16" msdata:rowOrder="15">
+        <Guia>2268443951</Guia>
+        <Novedad>La guía no ha sido movilizada</Novedad>
+        <IdDocumentoCliente>R08                 </IdDocumentoCliente>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias17" msdata:rowOrder="16">
+        <Guia>2268443946</Guia>
+        <Novedad>La guía no ha sido movilizada</Novedad>
+        <IdDocumentoCliente>R18                 </IdDocumentoCliente>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias18" msdata:rowOrder="17">
+        <Guia>2268443952</Guia>
+        <Novedad>La guía no ha sido movilizada</Novedad>
+        <IdDocumentoCliente>R02                 </IdDocumentoCliente>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias19" msdata:rowOrder="18">
+        <Guia>2268443936</Guia>
+        <Novedad>La guía no ha sido movilizada</Novedad>
+        <IdDocumentoCliente>R01                 </IdDocumentoCliente>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias20" msdata:rowOrder="19">
+        <Guia>2268443947</Guia>
+        <Novedad>La guía no ha sido movilizada</Novedad>
+        <IdDocumentoCliente>R05                 </IdDocumentoCliente>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias21" msdata:rowOrder="20">
+        <Guia>2268443967</Guia>
+        <Novedad>La guía no ha sido movilizada</Novedad>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias22" msdata:rowOrder="21">
+        <Guia>2268443950</Guia>
+        <Novedad>La guía no ha sido movilizada</Novedad>
+        <IdDocumentoCliente>R15                 </IdDocumentoCliente>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias23" msdata:rowOrder="22">
+        <Guia>2237835509</Guia>
+        <Novedad>Número de guía no pertenece al cliente de consulta, no es posible retornar información</Novedad>
+        <IdDocumentoCliente>EHEGL2511500001     </IdDocumentoCliente>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias24" msdata:rowOrder="23">
+        <Guia>729393086</Guia>
+        <Novedad>Guía no encontrada en el sistema de información, por favor comuníquese con Servicio al cliente.</Novedad>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias25" msdata:rowOrder="24">
+        <Guia>2237835511</Guia>
+        <Novedad>Número de guía no pertenece al cliente de consulta, no es posible retornar información</Novedad>
+        <IdDocumentoCliente>7UCBB24725124138    </IdDocumentoCliente>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias26" msdata:rowOrder="25">
+        <Guia>2237835512</Guia>
+        <Novedad>Número de guía no pertenece al cliente de consulta, no es posible retornar información</Novedad>
+        <IdDocumentoCliente>EHEYU2252110009     </IdDocumentoCliente>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias27" msdata:rowOrder="26">
+        <Guia>2237835510</Guia>
+        <Novedad>Número de guía no pertenece al cliente de consulta, no es posible retornar información</Novedad>
+        <IdDocumentoCliente>EHEGL2511100000     </IdDocumentoCliente>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias28" msdata:rowOrder="27">
+        <Guia>729219387</Guia>
+        <Novedad>Guía no encontrada en el sistema de información, por favor comuníquese con Servicio al cliente.</Novedad>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias29" msdata:rowOrder="28">
+        <Guia>729218581</Guia>
+        <Novedad>Guía no encontrada en el sistema de información, por favor comuníquese con Servicio al cliente.</Novedad>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias30" msdata:rowOrder="29">
+        <Guia>736167911</Guia>
+        <Novedad>Guía no encontrada en el sistema de información, por favor comuníquese con Servicio al cliente.</Novedad>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias31" msdata:rowOrder="30">
+        <Guia>736167915</Guia>
+        <Novedad>Guía no encontrada en el sistema de información, por favor comuníquese con Servicio al cliente.</Novedad>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias32" msdata:rowOrder="31">
+        <Guia>739377966</Guia>
+        <Novedad>Guía no encontrada en el sistema de información, por favor comuníquese con Servicio al cliente.</Novedad>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias33" msdata:rowOrder="32">
+        <Guia>739377965</Guia>
+        <Novedad>Guía no encontrada en el sistema de información, por favor comuníquese con Servicio al cliente.</Novedad>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias34" msdata:rowOrder="33">
+        <Guia>739377967</Guia>
+        <Novedad>Guía no encontrada en el sistema de información, por favor comuníquese con Servicio al cliente.</Novedad>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias35" msdata:rowOrder="34">
+        <Guia>738028337</Guia>
+        <Novedad>Guía no encontrada en el sistema de información, por favor comuníquese con Servicio al cliente.</Novedad>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias36" msdata:rowOrder="35">
+        <Guia>738028336</Guia>
+        <Novedad>Guía no encontrada en el sistema de información, por favor comuníquese con Servicio al cliente.</Novedad>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias37" msdata:rowOrder="36">
+        <Guia>2268442143</Guia>
+        <Novedad>La guía no ha sido movilizada</Novedad>
+        <IdDocumentoCliente xml:space="preserve">                    </IdDocumentoCliente>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias38" msdata:rowOrder="37">
+        <Guia>739377969</Guia>
+        <Novedad>Guía no encontrada en el sistema de información, por favor comuníquese con Servicio al cliente.</Novedad>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias39" msdata:rowOrder="38">
+        <Guia>2268443988</Guia>
+        <Novedad>La guía no ha sido movilizada</Novedad>
+        <IdDocumentoCliente xml:space="preserve">                    </IdDocumentoCliente>
+      </EstadosGuias>
+    </NewDataSet>
+  </diffgr:diffgram>
+</GuiasRespuesta>

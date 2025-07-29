@@ -1,0 +1,580 @@
+<GuiasRespuesta>
+  <xs:schema id="NewDataSet" xmlns="" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xs:element name="NewDataSet" msdata:IsDataSet="true" msdata:UseCurrentLocale="true">
+      <xs:complexType>
+        <xs:choice minOccurs="0" maxOccurs="unbounded">
+          <xs:element name="EstadosGuias">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="Guia" type="xs:decimal" minOccurs="0" />
+                <xs:element name="IdEstadoEnvio" type="xs:unsignedByte" minOccurs="0" />
+                <xs:element name="Estado_Envio" type="xs:string" minOccurs="0" />
+                <xs:element name="Fecha_Entrega" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="Novedad" type="xs:string" minOccurs="0" />
+                <xs:element name="IdDocumentoCliente" type="xs:string" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+        </xs:choice>
+      </xs:complexType>
+    </xs:element>
+  </xs:schema>
+  <diffgr:diffgram xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" xmlns:diffgr="urn:schemas-microsoft-com:xml-diffgram-v1">
+    <NewDataSet xmlns="">
+      <EstadosGuias diffgr:id="EstadosGuias1" msdata:rowOrder="0">
+        <Guia>2268440050</Guia>
+        <IdEstadoEnvio>3</IdEstadoEnvio>
+        <Estado_Envio>ENTREGADO</Estado_Envio>
+        <Fecha_Entrega>2025-07-03T14:00:00-05:00</Fecha_Entrega>
+        <IdDocumentoCliente xml:space="preserve">                    </IdDocumentoCliente>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias2" msdata:rowOrder="1">
+        <Guia>2268440031</Guia>
+        <IdEstadoEnvio>3</IdEstadoEnvio>
+        <Estado_Envio>ENTREGADO</Estado_Envio>
+        <Fecha_Entrega>2025-07-04T10:17:00-05:00</Fecha_Entrega>
+        <IdDocumentoCliente xml:space="preserve">                    </IdDocumentoCliente>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias3" msdata:rowOrder="2">
+        <Guia>2268440028</Guia>
+        <IdEstadoEnvio>3</IdEstadoEnvio>
+        <Estado_Envio>ENTREGADO</Estado_Envio>
+        <Fecha_Entrega>2025-07-03T11:21:00-05:00</Fecha_Entrega>
+        <IdDocumentoCliente xml:space="preserve">                    </IdDocumentoCliente>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias4" msdata:rowOrder="3">
+        <Guia>2268440040</Guia>
+        <IdEstadoEnvio>3</IdEstadoEnvio>
+        <Estado_Envio>ENTREGADO</Estado_Envio>
+        <Fecha_Entrega>2025-07-05T10:06:00-05:00</Fecha_Entrega>
+        <IdDocumentoCliente xml:space="preserve">                    </IdDocumentoCliente>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias5" msdata:rowOrder="4">
+        <Guia>2268440048</Guia>
+        <IdEstadoEnvio>3</IdEstadoEnvio>
+        <Estado_Envio>ENTREGADO</Estado_Envio>
+        <Fecha_Entrega>2025-07-05T11:25:00-05:00</Fecha_Entrega>
+        <IdDocumentoCliente xml:space="preserve">                    </IdDocumentoCliente>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias6" msdata:rowOrder="5">
+        <Guia>2268440049</Guia>
+        <IdEstadoEnvio>3</IdEstadoEnvio>
+        <Estado_Envio>ENTREGADO</Estado_Envio>
+        <Fecha_Entrega>2025-07-07T15:21:00-05:00</Fecha_Entrega>
+        <IdDocumentoCliente xml:space="preserve">                    </IdDocumentoCliente>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias7" msdata:rowOrder="6">
+        <Guia>2268440038</Guia>
+        <IdEstadoEnvio>3</IdEstadoEnvio>
+        <Estado_Envio>ENTREGADO</Estado_Envio>
+        <Fecha_Entrega>2025-07-07T15:37:00-05:00</Fecha_Entrega>
+        <IdDocumentoCliente xml:space="preserve">                    </IdDocumentoCliente>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias8" msdata:rowOrder="7">
+        <Guia>2268440043</Guia>
+        <IdEstadoEnvio>3</IdEstadoEnvio>
+        <Estado_Envio>ENTREGADO</Estado_Envio>
+        <Fecha_Entrega>2025-07-03T16:41:00-05:00</Fecha_Entrega>
+        <IdDocumentoCliente xml:space="preserve">                    </IdDocumentoCliente>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias9" msdata:rowOrder="8">
+        <Guia>2268440042</Guia>
+        <IdEstadoEnvio>3</IdEstadoEnvio>
+        <Estado_Envio>ENTREGADO</Estado_Envio>
+        <Fecha_Entrega>2025-07-08T14:59:00-05:00</Fecha_Entrega>
+        <IdDocumentoCliente xml:space="preserve">                    </IdDocumentoCliente>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias10" msdata:rowOrder="9">
+        <Guia>2268440052</Guia>
+        <IdEstadoEnvio>3</IdEstadoEnvio>
+        <Estado_Envio>ENTREGADO</Estado_Envio>
+        <Fecha_Entrega>2025-07-05T09:02:00-05:00</Fecha_Entrega>
+        <IdDocumentoCliente xml:space="preserve">                    </IdDocumentoCliente>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias11" msdata:rowOrder="10">
+        <Guia>2268440047</Guia>
+        <IdEstadoEnvio>3</IdEstadoEnvio>
+        <Estado_Envio>ENTREGADO</Estado_Envio>
+        <Fecha_Entrega>2025-07-03T10:24:00-05:00</Fecha_Entrega>
+        <IdDocumentoCliente xml:space="preserve">                    </IdDocumentoCliente>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias12" msdata:rowOrder="11">
+        <Guia>2237834895</Guia>
+        <Novedad>Número de guía no pertenece al cliente de consulta, no es posible retornar información</Novedad>
+        <IdDocumentoCliente>3GGBB24429100178    </IdDocumentoCliente>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias13" msdata:rowOrder="12">
+        <Guia>2268440118</Guia>
+        <IdEstadoEnvio>3</IdEstadoEnvio>
+        <Estado_Envio>ENTREGADO</Estado_Envio>
+        <Fecha_Entrega>2025-07-12T09:56:00-05:00</Fecha_Entrega>
+        <IdDocumentoCliente>Alkomprar Apartado L</IdDocumentoCliente>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias14" msdata:rowOrder="13">
+        <Guia>300001472067</Guia>
+        <Novedad>Guía no encontrada en el sistema de información, por favor comuníquese con Servicio al cliente.</Novedad>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias15" msdata:rowOrder="14">
+        <Guia>300001472070</Guia>
+        <Novedad>Guía no encontrada en el sistema de información, por favor comuníquese con Servicio al cliente.</Novedad>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias16" msdata:rowOrder="15">
+        <Guia>2268440106</Guia>
+        <Novedad>La guía no ha sido movilizada</Novedad>
+        <IdDocumentoCliente>Alkomprar Jardin pla</IdDocumentoCliente>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias17" msdata:rowOrder="16">
+        <Guia>300001472092</Guia>
+        <Novedad>Guía no encontrada en el sistema de información, por favor comuníquese con Servicio al cliente.</Novedad>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias18" msdata:rowOrder="17">
+        <Guia>2268440117</Guia>
+        <IdEstadoEnvio>3</IdEstadoEnvio>
+        <Estado_Envio>ENTREGADO</Estado_Envio>
+        <Fecha_Entrega>2025-07-25T09:59:00-05:00</Fecha_Entrega>
+        <IdDocumentoCliente>Alkomprar Unico Elia</IdDocumentoCliente>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias19" msdata:rowOrder="18">
+        <Guia>2268440124</Guia>
+        <Novedad>La guía no ha sido movilizada</Novedad>
+        <IdDocumentoCliente>Andres Julian Cerano</IdDocumentoCliente>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias20" msdata:rowOrder="19">
+        <Guia>2268440135</Guia>
+        <Novedad>La guía no ha sido movilizada</Novedad>
+        <IdDocumentoCliente>Blanca Nuri  Medina </IdDocumentoCliente>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias21" msdata:rowOrder="20">
+        <Guia>2268440138</Guia>
+        <Novedad>La guía no ha sido movilizada</Novedad>
+        <IdDocumentoCliente>Carlos Alberto Manco</IdDocumentoCliente>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias22" msdata:rowOrder="21">
+        <Guia>2268440132</Guia>
+        <Novedad>La guía no ha sido movilizada</Novedad>
+        <IdDocumentoCliente>John Eide  Restejo G</IdDocumentoCliente>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias23" msdata:rowOrder="22">
+        <Guia>2268440134</Guia>
+        <Novedad>La guía no ha sido movilizada</Novedad>
+        <IdDocumentoCliente>Miriam Rocio  Chavar</IdDocumentoCliente>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias24" msdata:rowOrder="23">
+        <Guia>2268440129</Guia>
+        <Novedad>La guía no ha sido movilizada</Novedad>
+        <IdDocumentoCliente>Wendy Alexandra Agui</IdDocumentoCliente>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias25" msdata:rowOrder="24">
+        <Guia>736167844</Guia>
+        <Novedad>Guía no encontrada en el sistema de información, por favor comuníquese con Servicio al cliente.</Novedad>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias26" msdata:rowOrder="25">
+        <Guia>736167843</Guia>
+        <Novedad>Guía no encontrada en el sistema de información, por favor comuníquese con Servicio al cliente.</Novedad>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias27" msdata:rowOrder="26">
+        <Guia>736167840</Guia>
+        <Novedad>Guía no encontrada en el sistema de información, por favor comuníquese con Servicio al cliente.</Novedad>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias28" msdata:rowOrder="27">
+        <Guia>2268441651</Guia>
+        <IdEstadoEnvio>3</IdEstadoEnvio>
+        <Estado_Envio>ENTREGADO</Estado_Envio>
+        <Fecha_Entrega>2025-07-14T17:40:00-05:00</Fecha_Entrega>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias29" msdata:rowOrder="28">
+        <Guia>2267061250</Guia>
+        <IdEstadoEnvio>3</IdEstadoEnvio>
+        <Estado_Envio>ENTREGADO</Estado_Envio>
+        <Fecha_Entrega>2025-07-11T09:51:00-05:00</Fecha_Entrega>
+        <IdDocumentoCliente>0                   </IdDocumentoCliente>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias30" msdata:rowOrder="29">
+        <Guia>300001472069</Guia>
+        <Novedad>Guía no encontrada en el sistema de información, por favor comuníquese con Servicio al cliente.</Novedad>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias31" msdata:rowOrder="30">
+        <Guia>300001472071</Guia>
+        <Novedad>Guía no encontrada en el sistema de información, por favor comuníquese con Servicio al cliente.</Novedad>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias32" msdata:rowOrder="31">
+        <Guia>300001472083</Guia>
+        <Novedad>Guía no encontrada en el sistema de información, por favor comuníquese con Servicio al cliente.</Novedad>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias33" msdata:rowOrder="32">
+        <Guia>300001472090</Guia>
+        <Novedad>Guía no encontrada en el sistema de información, por favor comuníquese con Servicio al cliente.</Novedad>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias34" msdata:rowOrder="33">
+        <Guia>2268440254</Guia>
+        <Novedad>La guía no ha sido movilizada</Novedad>
+        <IdDocumentoCliente>Alkomprar Unico Fran</IdDocumentoCliente>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias35" msdata:rowOrder="34">
+        <Guia>2268440259</Guia>
+        <Novedad>La guía no ha sido movilizada</Novedad>
+        <IdDocumentoCliente>Dylan Nuñez         </IdDocumentoCliente>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias36" msdata:rowOrder="35">
+        <Guia>2268440263</Guia>
+        <Novedad>La guía no ha sido movilizada</Novedad>
+        <IdDocumentoCliente>JUMBO CHIA Breyner R</IdDocumentoCliente>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias37" msdata:rowOrder="36">
+        <Guia>2268439150</Guia>
+        <IdEstadoEnvio>3</IdEstadoEnvio>
+        <Estado_Envio>ENTREGADO</Estado_Envio>
+        <Fecha_Entrega>2025-07-05T08:40:00-05:00</Fecha_Entrega>
+        <IdDocumentoCliente xml:space="preserve">                    </IdDocumentoCliente>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias38" msdata:rowOrder="37">
+        <Guia>2268440055</Guia>
+        <IdEstadoEnvio>3</IdEstadoEnvio>
+        <Estado_Envio>ENTREGADO</Estado_Envio>
+        <Fecha_Entrega>2025-07-04T13:11:00-05:00</Fecha_Entrega>
+        <IdDocumentoCliente xml:space="preserve">                    </IdDocumentoCliente>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias39" msdata:rowOrder="38">
+        <Guia>2268440036</Guia>
+        <IdEstadoEnvio>3</IdEstadoEnvio>
+        <Estado_Envio>ENTREGADO</Estado_Envio>
+        <Fecha_Entrega>2025-07-04T16:17:00-05:00</Fecha_Entrega>
+        <IdDocumentoCliente xml:space="preserve">                    </IdDocumentoCliente>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias40" msdata:rowOrder="39">
+        <Guia>2268440319</Guia>
+        <IdEstadoEnvio>3</IdEstadoEnvio>
+        <Estado_Envio>ENTREGADO</Estado_Envio>
+        <Fecha_Entrega>2025-07-04T15:14:00-05:00</Fecha_Entrega>
+        <IdDocumentoCliente xml:space="preserve">                    </IdDocumentoCliente>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias41" msdata:rowOrder="40">
+        <Guia>2268440276</Guia>
+        <IdEstadoEnvio>3</IdEstadoEnvio>
+        <Estado_Envio>ENTREGADO</Estado_Envio>
+        <Fecha_Entrega>2025-07-04T12:57:00-05:00</Fecha_Entrega>
+        <IdDocumentoCliente xml:space="preserve">                    </IdDocumentoCliente>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias42" msdata:rowOrder="41">
+        <Guia>2268440318</Guia>
+        <IdEstadoEnvio>3</IdEstadoEnvio>
+        <Estado_Envio>ENTREGADO</Estado_Envio>
+        <Fecha_Entrega>2025-07-05T16:16:00-05:00</Fecha_Entrega>
+        <IdDocumentoCliente xml:space="preserve">                    </IdDocumentoCliente>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias43" msdata:rowOrder="42">
+        <Guia>2268440320</Guia>
+        <IdEstadoEnvio>3</IdEstadoEnvio>
+        <Estado_Envio>ENTREGADO</Estado_Envio>
+        <Fecha_Entrega>2025-07-04T16:33:00-05:00</Fecha_Entrega>
+        <IdDocumentoCliente xml:space="preserve">                    </IdDocumentoCliente>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias44" msdata:rowOrder="43">
+        <Guia>2268440317</Guia>
+        <IdEstadoEnvio>3</IdEstadoEnvio>
+        <Estado_Envio>ENTREGADO</Estado_Envio>
+        <Fecha_Entrega>2025-07-04T12:13:00-05:00</Fecha_Entrega>
+        <IdDocumentoCliente xml:space="preserve">                    </IdDocumentoCliente>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias45" msdata:rowOrder="44">
+        <Guia>2268440315</Guia>
+        <IdEstadoEnvio>3</IdEstadoEnvio>
+        <Estado_Envio>ENTREGADO</Estado_Envio>
+        <Fecha_Entrega>2025-07-04T20:09:00-05:00</Fecha_Entrega>
+        <IdDocumentoCliente xml:space="preserve">                    </IdDocumentoCliente>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias46" msdata:rowOrder="45">
+        <Guia>2268440314</Guia>
+        <IdEstadoEnvio>3</IdEstadoEnvio>
+        <Estado_Envio>ENTREGADO</Estado_Envio>
+        <Fecha_Entrega>2025-07-04T13:16:00-05:00</Fecha_Entrega>
+        <IdDocumentoCliente xml:space="preserve">                    </IdDocumentoCliente>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias47" msdata:rowOrder="46">
+        <Guia>2268440312</Guia>
+        <IdEstadoEnvio>3</IdEstadoEnvio>
+        <Estado_Envio>ENTREGADO</Estado_Envio>
+        <Fecha_Entrega>2025-07-08T17:40:00-05:00</Fecha_Entrega>
+        <IdDocumentoCliente xml:space="preserve">                    </IdDocumentoCliente>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias48" msdata:rowOrder="47">
+        <Guia>2268440307</Guia>
+        <IdEstadoEnvio>3</IdEstadoEnvio>
+        <Estado_Envio>ENTREGADO</Estado_Envio>
+        <Fecha_Entrega>2025-07-04T15:07:00-05:00</Fecha_Entrega>
+        <IdDocumentoCliente xml:space="preserve">                    </IdDocumentoCliente>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias49" msdata:rowOrder="48">
+        <Guia>2268440299</Guia>
+        <IdEstadoEnvio>3</IdEstadoEnvio>
+        <Estado_Envio>ENTREGADO</Estado_Envio>
+        <Fecha_Entrega>2025-07-08T17:40:00-05:00</Fecha_Entrega>
+        <IdDocumentoCliente xml:space="preserve">                    </IdDocumentoCliente>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias50" msdata:rowOrder="49">
+        <Guia>2268440302</Guia>
+        <IdEstadoEnvio>3</IdEstadoEnvio>
+        <Estado_Envio>ENTREGADO</Estado_Envio>
+        <Fecha_Entrega>2025-07-08T15:38:00-05:00</Fecha_Entrega>
+        <IdDocumentoCliente xml:space="preserve">                    </IdDocumentoCliente>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias51" msdata:rowOrder="50">
+        <Guia>2268440305</Guia>
+        <IdEstadoEnvio>3</IdEstadoEnvio>
+        <Estado_Envio>ENTREGADO</Estado_Envio>
+        <Fecha_Entrega>2025-07-04T10:54:00-05:00</Fecha_Entrega>
+        <IdDocumentoCliente xml:space="preserve">                    </IdDocumentoCliente>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias52" msdata:rowOrder="51">
+        <Guia>2268440298</Guia>
+        <IdEstadoEnvio>3</IdEstadoEnvio>
+        <Estado_Envio>ENTREGADO</Estado_Envio>
+        <Fecha_Entrega>2025-07-04T13:09:00-05:00</Fecha_Entrega>
+        <IdDocumentoCliente xml:space="preserve">                    </IdDocumentoCliente>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias53" msdata:rowOrder="52">
+        <Guia>2268440292</Guia>
+        <IdEstadoEnvio>3</IdEstadoEnvio>
+        <Estado_Envio>ENTREGADO</Estado_Envio>
+        <Fecha_Entrega>2025-07-04T13:53:00-05:00</Fecha_Entrega>
+        <IdDocumentoCliente xml:space="preserve">                    </IdDocumentoCliente>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias54" msdata:rowOrder="53">
+        <Guia>2268440291</Guia>
+        <IdEstadoEnvio>3</IdEstadoEnvio>
+        <Estado_Envio>ENTREGADO</Estado_Envio>
+        <Fecha_Entrega>2025-07-07T12:46:00-05:00</Fecha_Entrega>
+        <IdDocumentoCliente xml:space="preserve">                    </IdDocumentoCliente>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias55" msdata:rowOrder="54">
+        <Guia>2268440293</Guia>
+        <IdEstadoEnvio>3</IdEstadoEnvio>
+        <Estado_Envio>ENTREGADO</Estado_Envio>
+        <Fecha_Entrega>2025-07-08T14:10:00-05:00</Fecha_Entrega>
+        <IdDocumentoCliente xml:space="preserve">                    </IdDocumentoCliente>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias56" msdata:rowOrder="55">
+        <Guia>2268440285</Guia>
+        <IdEstadoEnvio>3</IdEstadoEnvio>
+        <Estado_Envio>ENTREGADO</Estado_Envio>
+        <Fecha_Entrega>2025-07-04T11:13:00-05:00</Fecha_Entrega>
+        <IdDocumentoCliente xml:space="preserve">                    </IdDocumentoCliente>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias57" msdata:rowOrder="56">
+        <Guia>2268440369</Guia>
+        <IdEstadoEnvio>3</IdEstadoEnvio>
+        <Estado_Envio>ENTREGADO</Estado_Envio>
+        <Fecha_Entrega>2025-07-15T10:00:00-05:00</Fecha_Entrega>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias58" msdata:rowOrder="57">
+        <Guia>2268440284</Guia>
+        <IdEstadoEnvio>3</IdEstadoEnvio>
+        <Estado_Envio>ENTREGADO</Estado_Envio>
+        <Fecha_Entrega>2025-07-04T10:52:00-05:00</Fecha_Entrega>
+        <IdDocumentoCliente xml:space="preserve">                    </IdDocumentoCliente>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias59" msdata:rowOrder="58">
+        <Guia>2268440279</Guia>
+        <IdEstadoEnvio>3</IdEstadoEnvio>
+        <Estado_Envio>ENTREGADO</Estado_Envio>
+        <Fecha_Entrega>2025-07-08T14:51:00-05:00</Fecha_Entrega>
+        <IdDocumentoCliente xml:space="preserve">                    </IdDocumentoCliente>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias60" msdata:rowOrder="59">
+        <Guia>2268440277</Guia>
+        <IdEstadoEnvio>3</IdEstadoEnvio>
+        <Estado_Envio>ENTREGADO</Estado_Envio>
+        <Fecha_Entrega>2025-07-08T10:59:00-05:00</Fecha_Entrega>
+        <IdDocumentoCliente xml:space="preserve">                    </IdDocumentoCliente>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias61" msdata:rowOrder="60">
+        <Guia>2268440275</Guia>
+        <IdEstadoEnvio>3</IdEstadoEnvio>
+        <Estado_Envio>ENTREGADO</Estado_Envio>
+        <Fecha_Entrega>2025-07-07T14:24:00-05:00</Fecha_Entrega>
+        <IdDocumentoCliente xml:space="preserve">                    </IdDocumentoCliente>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias62" msdata:rowOrder="61">
+        <Guia>2268440274</Guia>
+        <IdEstadoEnvio>3</IdEstadoEnvio>
+        <Estado_Envio>ENTREGADO</Estado_Envio>
+        <Fecha_Entrega>2025-07-07T16:45:00-05:00</Fecha_Entrega>
+        <IdDocumentoCliente xml:space="preserve">                    </IdDocumentoCliente>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias63" msdata:rowOrder="62">
+        <Guia>2268440272</Guia>
+        <IdEstadoEnvio>3</IdEstadoEnvio>
+        <Estado_Envio>ENTREGADO</Estado_Envio>
+        <Fecha_Entrega>2025-07-07T14:52:00-05:00</Fecha_Entrega>
+        <IdDocumentoCliente xml:space="preserve">                    </IdDocumentoCliente>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias64" msdata:rowOrder="63">
+        <Guia>2268440271</Guia>
+        <IdEstadoEnvio>3</IdEstadoEnvio>
+        <Estado_Envio>ENTREGADO</Estado_Envio>
+        <Fecha_Entrega>2025-07-04T16:38:00-05:00</Fecha_Entrega>
+        <IdDocumentoCliente xml:space="preserve">                    </IdDocumentoCliente>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias65" msdata:rowOrder="64">
+        <Guia>2268440278</Guia>
+        <IdEstadoEnvio>3</IdEstadoEnvio>
+        <Estado_Envio>ENTREGADO</Estado_Envio>
+        <Fecha_Entrega>2025-07-10T12:34:00-05:00</Fecha_Entrega>
+        <IdDocumentoCliente xml:space="preserve">                    </IdDocumentoCliente>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias66" msdata:rowOrder="65">
+        <Guia>2268440270</Guia>
+        <IdEstadoEnvio>3</IdEstadoEnvio>
+        <Estado_Envio>ENTREGADO</Estado_Envio>
+        <Fecha_Entrega>2025-07-05T10:29:00-05:00</Fecha_Entrega>
+        <IdDocumentoCliente xml:space="preserve">                    </IdDocumentoCliente>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias67" msdata:rowOrder="66">
+        <Guia>2268440287</Guia>
+        <IdEstadoEnvio>3</IdEstadoEnvio>
+        <Estado_Envio>ENTREGADO</Estado_Envio>
+        <Fecha_Entrega>2025-07-05T12:39:00-05:00</Fecha_Entrega>
+        <IdDocumentoCliente xml:space="preserve">                    </IdDocumentoCliente>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias68" msdata:rowOrder="67">
+        <Guia>739377786</Guia>
+        <Novedad>Guía no encontrada en el sistema de información, por favor comuníquese con Servicio al cliente.</Novedad>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias69" msdata:rowOrder="68">
+        <Guia>2268440033</Guia>
+        <IdEstadoEnvio>3</IdEstadoEnvio>
+        <Estado_Envio>ENTREGADO</Estado_Envio>
+        <Fecha_Entrega>2025-07-04T14:43:00-05:00</Fecha_Entrega>
+        <IdDocumentoCliente xml:space="preserve">                    </IdDocumentoCliente>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias70" msdata:rowOrder="69">
+        <Guia>2267061254</Guia>
+        <Novedad>La guía no ha sido movilizada</Novedad>
+        <IdDocumentoCliente>0                   </IdDocumentoCliente>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias71" msdata:rowOrder="70">
+        <Guia>2268440382</Guia>
+        <IdEstadoEnvio>2</IdEstadoEnvio>
+        <Estado_Envio>EN PROCESAMIENTO</Estado_Envio>
+        <IdDocumentoCliente>CE POPAYAN CR 4 YOHA</IdDocumentoCliente>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias72" msdata:rowOrder="71">
+        <Guia>300001472076</Guia>
+        <Novedad>Guía no encontrada en el sistema de información, por favor comuníquese con Servicio al cliente.</Novedad>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias73" msdata:rowOrder="72">
+        <Guia>300001472084</Guia>
+        <Novedad>Guía no encontrada en el sistema de información, por favor comuníquese con Servicio al cliente.</Novedad>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias74" msdata:rowOrder="73">
+        <Guia>2268440399</Guia>
+        <Novedad>La guía no ha sido movilizada</Novedad>
+        <IdDocumentoCliente>Gisele Andrea Montez</IdDocumentoCliente>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias75" msdata:rowOrder="74">
+        <Guia>2268440396</Guia>
+        <Novedad>La guía no ha sido movilizada</Novedad>
+        <IdDocumentoCliente>Julian  Juarez      </IdDocumentoCliente>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias76" msdata:rowOrder="75">
+        <Guia>2237834955</Guia>
+        <Novedad>Número de guía no pertenece al cliente de consulta, no es posible retornar información</Novedad>
+        <IdDocumentoCliente>4PPTQ25218004351    </IdDocumentoCliente>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias77" msdata:rowOrder="76">
+        <Guia>2237834957</Guia>
+        <Novedad>Número de guía no pertenece al cliente de consulta, no es posible retornar información</Novedad>
+        <IdDocumentoCliente>2UKBB25405100412    </IdDocumentoCliente>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias78" msdata:rowOrder="77">
+        <Guia>2237834956</Guia>
+        <Novedad>Número de guía no pertenece al cliente de consulta, no es posible retornar información</Novedad>
+        <IdDocumentoCliente>3DXTQ24A09001188    </IdDocumentoCliente>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias79" msdata:rowOrder="78">
+        <Guia>2268440309</Guia>
+        <IdEstadoEnvio>3</IdEstadoEnvio>
+        <Estado_Envio>ENTREGADO</Estado_Envio>
+        <Fecha_Entrega>2025-07-08T16:11:00-05:00</Fecha_Entrega>
+        <IdDocumentoCliente xml:space="preserve">                    </IdDocumentoCliente>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias80" msdata:rowOrder="79">
+        <Guia>2268440311</Guia>
+        <IdEstadoEnvio>3</IdEstadoEnvio>
+        <Estado_Envio>ENTREGADO</Estado_Envio>
+        <Fecha_Entrega>2025-07-05T14:14:00-05:00</Fecha_Entrega>
+        <IdDocumentoCliente xml:space="preserve">                    </IdDocumentoCliente>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias81" msdata:rowOrder="80">
+        <Guia>2268440313</Guia>
+        <IdEstadoEnvio>3</IdEstadoEnvio>
+        <Estado_Envio>ENTREGADO</Estado_Envio>
+        <Fecha_Entrega>2025-07-08T14:06:00-05:00</Fecha_Entrega>
+        <IdDocumentoCliente xml:space="preserve">                    </IdDocumentoCliente>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias82" msdata:rowOrder="81">
+        <Guia>2268439364</Guia>
+        <IdEstadoEnvio>3</IdEstadoEnvio>
+        <Estado_Envio>ENTREGADO</Estado_Envio>
+        <Fecha_Entrega>2025-07-07T15:40:00-05:00</Fecha_Entrega>
+        <IdDocumentoCliente xml:space="preserve">                    </IdDocumentoCliente>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias83" msdata:rowOrder="82">
+        <Guia>2268440452</Guia>
+        <IdEstadoEnvio>3</IdEstadoEnvio>
+        <Estado_Envio>ENTREGADO</Estado_Envio>
+        <Fecha_Entrega>2025-07-12T10:08:00-05:00</Fecha_Entrega>
+        <IdDocumentoCliente xml:space="preserve">                    </IdDocumentoCliente>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias84" msdata:rowOrder="83">
+        <Guia>2268440432</Guia>
+        <IdEstadoEnvio>3</IdEstadoEnvio>
+        <Estado_Envio>ENTREGADO</Estado_Envio>
+        <Fecha_Entrega>2025-07-05T13:27:00-05:00</Fecha_Entrega>
+        <IdDocumentoCliente xml:space="preserve">                    </IdDocumentoCliente>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias85" msdata:rowOrder="84">
+        <Guia>2268442959</Guia>
+        <IdEstadoEnvio>3</IdEstadoEnvio>
+        <Estado_Envio>ENTREGADO</Estado_Envio>
+        <Fecha_Entrega>2025-07-25T09:29:00-05:00</Fecha_Entrega>
+        <IdDocumentoCliente xml:space="preserve">                    </IdDocumentoCliente>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias86" msdata:rowOrder="85">
+        <Guia>2268440450</Guia>
+        <IdEstadoEnvio>3</IdEstadoEnvio>
+        <Estado_Envio>ENTREGADO</Estado_Envio>
+        <Fecha_Entrega>2025-07-07T12:36:00-05:00</Fecha_Entrega>
+        <IdDocumentoCliente xml:space="preserve">                    </IdDocumentoCliente>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias87" msdata:rowOrder="86">
+        <Guia>2268440289</Guia>
+        <IdEstadoEnvio>3</IdEstadoEnvio>
+        <Estado_Envio>ENTREGADO</Estado_Envio>
+        <Fecha_Entrega>2025-07-07T15:55:00-05:00</Fecha_Entrega>
+        <IdDocumentoCliente xml:space="preserve">                    </IdDocumentoCliente>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias88" msdata:rowOrder="87">
+        <Guia>2268440294</Guia>
+        <IdEstadoEnvio>3</IdEstadoEnvio>
+        <Estado_Envio>ENTREGADO</Estado_Envio>
+        <Fecha_Entrega>2025-07-07T15:56:00-05:00</Fecha_Entrega>
+        <IdDocumentoCliente xml:space="preserve">                    </IdDocumentoCliente>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias89" msdata:rowOrder="88">
+        <Guia>2268440440</Guia>
+        <IdEstadoEnvio>3</IdEstadoEnvio>
+        <Estado_Envio>ENTREGADO</Estado_Envio>
+        <Fecha_Entrega>2025-07-08T15:34:00-05:00</Fecha_Entrega>
+        <IdDocumentoCliente xml:space="preserve">                    </IdDocumentoCliente>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias90" msdata:rowOrder="89">
+        <Guia>2268440429</Guia>
+        <IdEstadoEnvio>3</IdEstadoEnvio>
+        <Estado_Envio>ENTREGADO</Estado_Envio>
+        <Fecha_Entrega>2025-07-07T17:33:00-05:00</Fecha_Entrega>
+        <IdDocumentoCliente xml:space="preserve">                    </IdDocumentoCliente>
+      </EstadosGuias>
+    </NewDataSet>
+  </diffgr:diffgram>
+</GuiasRespuesta>

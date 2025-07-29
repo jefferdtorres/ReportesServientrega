@@ -1,0 +1,411 @@
+<GuiasRespuesta>
+  <xs:schema id="NewDataSet" xmlns="" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xs:element name="NewDataSet" msdata:IsDataSet="true" msdata:UseCurrentLocale="true">
+      <xs:complexType>
+        <xs:choice minOccurs="0" maxOccurs="unbounded">
+          <xs:element name="EstadosGuias">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="Guia" type="xs:decimal" minOccurs="0" />
+                <xs:element name="IdEstadoEnvio" type="xs:unsignedByte" minOccurs="0" />
+                <xs:element name="Estado_Envio" type="xs:string" minOccurs="0" />
+                <xs:element name="Fecha_Entrega" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="Novedad" type="xs:string" minOccurs="0" />
+                <xs:element name="IdDocumentoCliente" type="xs:string" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+        </xs:choice>
+      </xs:complexType>
+    </xs:element>
+  </xs:schema>
+  <diffgr:diffgram xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" xmlns:diffgr="urn:schemas-microsoft-com:xml-diffgram-v1">
+    <NewDataSet xmlns="">
+      <EstadosGuias diffgr:id="EstadosGuias1" msdata:rowOrder="0">
+        <Guia>2268443523</Guia>
+        <IdEstadoEnvio>3</IdEstadoEnvio>
+        <Estado_Envio>ENTREGADO</Estado_Envio>
+        <Fecha_Entrega>2025-07-28T10:41:00-05:00</Fecha_Entrega>
+        <IdDocumentoCliente>R06                 </IdDocumentoCliente>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias2" msdata:rowOrder="1">
+        <Guia>2268443605</Guia>
+        <IdEstadoEnvio>2</IdEstadoEnvio>
+        <Estado_Envio>EN PROCESAMIENTO</Estado_Envio>
+        <IdDocumentoCliente xml:space="preserve">                    </IdDocumentoCliente>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias3" msdata:rowOrder="2">
+        <Guia>2268443606</Guia>
+        <IdEstadoEnvio>2</IdEstadoEnvio>
+        <Estado_Envio>EN PROCESAMIENTO</Estado_Envio>
+        <IdDocumentoCliente xml:space="preserve">                    </IdDocumentoCliente>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias4" msdata:rowOrder="3">
+        <Guia>2268443607</Guia>
+        <IdEstadoEnvio>2</IdEstadoEnvio>
+        <Estado_Envio>EN PROCESAMIENTO</Estado_Envio>
+        <IdDocumentoCliente xml:space="preserve">                    </IdDocumentoCliente>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias5" msdata:rowOrder="4">
+        <Guia>2268443518</Guia>
+        <IdEstadoEnvio>3</IdEstadoEnvio>
+        <Estado_Envio>ENTREGADO</Estado_Envio>
+        <Fecha_Entrega>2025-07-26T13:01:00-05:00</Fecha_Entrega>
+        <IdDocumentoCliente>R14                 </IdDocumentoCliente>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias6" msdata:rowOrder="5">
+        <Guia>2268443604</Guia>
+        <IdEstadoEnvio>3</IdEstadoEnvio>
+        <Estado_Envio>ENTREGADO</Estado_Envio>
+        <Fecha_Entrega>2025-07-26T12:55:00-05:00</Fecha_Entrega>
+        <IdDocumentoCliente xml:space="preserve">                    </IdDocumentoCliente>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias7" msdata:rowOrder="6">
+        <Guia>2268443515</Guia>
+        <IdEstadoEnvio>3</IdEstadoEnvio>
+        <Estado_Envio>ENTREGADO</Estado_Envio>
+        <Fecha_Entrega>2025-07-26T12:05:00-05:00</Fecha_Entrega>
+        <IdDocumentoCliente>R10                 </IdDocumentoCliente>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias8" msdata:rowOrder="7">
+        <Guia>2268443595</Guia>
+        <IdEstadoEnvio>2</IdEstadoEnvio>
+        <Estado_Envio>EN PROCESAMIENTO</Estado_Envio>
+        <IdDocumentoCliente xml:space="preserve">                    </IdDocumentoCliente>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias9" msdata:rowOrder="8">
+        <Guia>2268443516</Guia>
+        <IdEstadoEnvio>2</IdEstadoEnvio>
+        <Estado_Envio>EN PROCESAMIENTO</Estado_Envio>
+        <IdDocumentoCliente>R12                 </IdDocumentoCliente>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias10" msdata:rowOrder="9">
+        <Guia>2268443597</Guia>
+        <IdEstadoEnvio>2</IdEstadoEnvio>
+        <Estado_Envio>EN PROCESAMIENTO</Estado_Envio>
+        <IdDocumentoCliente xml:space="preserve">                    </IdDocumentoCliente>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias11" msdata:rowOrder="10">
+        <Guia>2268443594</Guia>
+        <IdEstadoEnvio>2</IdEstadoEnvio>
+        <Estado_Envio>EN PROCESAMIENTO</Estado_Envio>
+        <IdDocumentoCliente xml:space="preserve">                    </IdDocumentoCliente>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias12" msdata:rowOrder="11">
+        <Guia>2268443596</Guia>
+        <IdEstadoEnvio>3</IdEstadoEnvio>
+        <Estado_Envio>ENTREGADO</Estado_Envio>
+        <Fecha_Entrega>2025-07-26T14:45:00-05:00</Fecha_Entrega>
+        <IdDocumentoCliente xml:space="preserve">                    </IdDocumentoCliente>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias13" msdata:rowOrder="12">
+        <Guia>2268443603</Guia>
+        <IdEstadoEnvio>2</IdEstadoEnvio>
+        <Estado_Envio>EN PROCESAMIENTO</Estado_Envio>
+        <IdDocumentoCliente xml:space="preserve">                    </IdDocumentoCliente>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias14" msdata:rowOrder="13">
+        <Guia>2268443602</Guia>
+        <IdEstadoEnvio>3</IdEstadoEnvio>
+        <Estado_Envio>ENTREGADO</Estado_Envio>
+        <Fecha_Entrega>2025-07-26T12:02:00-05:00</Fecha_Entrega>
+        <IdDocumentoCliente xml:space="preserve">                    </IdDocumentoCliente>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias15" msdata:rowOrder="14">
+        <Guia>2268443601</Guia>
+        <IdEstadoEnvio>3</IdEstadoEnvio>
+        <Estado_Envio>ENTREGADO</Estado_Envio>
+        <Fecha_Entrega>2025-07-28T10:36:00-05:00</Fecha_Entrega>
+        <IdDocumentoCliente xml:space="preserve">                    </IdDocumentoCliente>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias16" msdata:rowOrder="15">
+        <Guia>2268443600</Guia>
+        <IdEstadoEnvio>2</IdEstadoEnvio>
+        <Estado_Envio>EN PROCESAMIENTO</Estado_Envio>
+        <IdDocumentoCliente xml:space="preserve">                    </IdDocumentoCliente>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias17" msdata:rowOrder="16">
+        <Guia>2268443598</Guia>
+        <IdEstadoEnvio>2</IdEstadoEnvio>
+        <Estado_Envio>EN PROCESAMIENTO</Estado_Envio>
+        <IdDocumentoCliente xml:space="preserve">                    </IdDocumentoCliente>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias18" msdata:rowOrder="17">
+        <Guia>2268443599</Guia>
+        <IdEstadoEnvio>2</IdEstadoEnvio>
+        <Estado_Envio>EN PROCESAMIENTO</Estado_Envio>
+        <IdDocumentoCliente xml:space="preserve">                    </IdDocumentoCliente>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias19" msdata:rowOrder="18">
+        <Guia>2268443592</Guia>
+        <IdEstadoEnvio>3</IdEstadoEnvio>
+        <Estado_Envio>ENTREGADO</Estado_Envio>
+        <Fecha_Entrega>2025-07-28T10:01:00-05:00</Fecha_Entrega>
+        <IdDocumentoCliente xml:space="preserve">                    </IdDocumentoCliente>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias20" msdata:rowOrder="19">
+        <Guia>2237835467</Guia>
+        <Novedad>Número de guía no pertenece al cliente de consulta, no es posible retornar información</Novedad>
+        <IdDocumentoCliente>4MRTQ25312002916    </IdDocumentoCliente>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias21" msdata:rowOrder="20">
+        <Guia>2268443107</Guia>
+        <IdEstadoEnvio>2</IdEstadoEnvio>
+        <Estado_Envio>EN PROCESAMIENTO</Estado_Envio>
+        <IdDocumentoCliente xml:space="preserve">                    </IdDocumentoCliente>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias22" msdata:rowOrder="21">
+        <Guia>2237835466</Guia>
+        <Novedad>Número de guía no pertenece al cliente de consulta, no es posible retornar información</Novedad>
+        <IdDocumentoCliente>3DPTQ24924002160    </IdDocumentoCliente>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias23" msdata:rowOrder="22">
+        <Guia>729211563</Guia>
+        <Novedad>Guía no encontrada en el sistema de información, por favor comuníquese con Servicio al cliente.</Novedad>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias24" msdata:rowOrder="23">
+        <Guia>729218739</Guia>
+        <Novedad>Guía no encontrada en el sistema de información, por favor comuníquese con Servicio al cliente.</Novedad>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias25" msdata:rowOrder="24">
+        <Guia>2268439917</Guia>
+        <Novedad>La guía no ha sido movilizada</Novedad>
+        <IdDocumentoCliente xml:space="preserve">                    </IdDocumentoCliente>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias26" msdata:rowOrder="25">
+        <Guia>2268441340</Guia>
+        <IdEstadoEnvio>3</IdEstadoEnvio>
+        <Estado_Envio>ENTREGADO</Estado_Envio>
+        <Fecha_Entrega>2025-07-17T10:27:00-05:00</Fecha_Entrega>
+        <IdDocumentoCliente>CE IBAGUE PIEDRAPINT</IdDocumentoCliente>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias27" msdata:rowOrder="26">
+        <Guia>2267061449</Guia>
+        <Novedad>La guía no ha sido movilizada</Novedad>
+        <IdDocumentoCliente>0                   </IdDocumentoCliente>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias28" msdata:rowOrder="27">
+        <Guia>2267061446</Guia>
+        <Novedad>La guía no ha sido movilizada</Novedad>
+        <IdDocumentoCliente>0                   </IdDocumentoCliente>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias29" msdata:rowOrder="28">
+        <Guia>2267061450</Guia>
+        <Novedad>La guía no ha sido movilizada</Novedad>
+        <IdDocumentoCliente>0                   </IdDocumentoCliente>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias30" msdata:rowOrder="29">
+        <Guia>2267061447</Guia>
+        <Novedad>La guía no ha sido movilizada</Novedad>
+        <IdDocumentoCliente>0                   </IdDocumentoCliente>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias31" msdata:rowOrder="30">
+        <Guia>2267061448</Guia>
+        <Novedad>La guía no ha sido movilizada</Novedad>
+        <IdDocumentoCliente>0                   </IdDocumentoCliente>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias32" msdata:rowOrder="31">
+        <Guia>2268443661</Guia>
+        <IdEstadoEnvio>2</IdEstadoEnvio>
+        <Estado_Envio>EN PROCESAMIENTO</Estado_Envio>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias33" msdata:rowOrder="32">
+        <Guia>2267061444</Guia>
+        <IdEstadoEnvio>2</IdEstadoEnvio>
+        <Estado_Envio>EN PROCESAMIENTO</Estado_Envio>
+        <IdDocumentoCliente>0                   </IdDocumentoCliente>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias34" msdata:rowOrder="33">
+        <Guia>2267061445</Guia>
+        <IdEstadoEnvio>2</IdEstadoEnvio>
+        <Estado_Envio>EN PROCESAMIENTO</Estado_Envio>
+        <IdDocumentoCliente>0                   </IdDocumentoCliente>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias35" msdata:rowOrder="34">
+        <Guia>2268443642</Guia>
+        <IdEstadoEnvio>2</IdEstadoEnvio>
+        <Estado_Envio>EN PROCESAMIENTO</Estado_Envio>
+        <IdDocumentoCliente>R21                 </IdDocumentoCliente>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias36" msdata:rowOrder="35">
+        <Guia>2268443623</Guia>
+        <IdEstadoEnvio>2</IdEstadoEnvio>
+        <Estado_Envio>EN PROCESAMIENTO</Estado_Envio>
+        <IdDocumentoCliente>R01                 </IdDocumentoCliente>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias37" msdata:rowOrder="36">
+        <Guia>2268443641</Guia>
+        <IdEstadoEnvio>2</IdEstadoEnvio>
+        <Estado_Envio>EN PROCESAMIENTO</Estado_Envio>
+        <IdDocumentoCliente>R20                 </IdDocumentoCliente>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias38" msdata:rowOrder="37">
+        <Guia>2268443639</Guia>
+        <IdEstadoEnvio>2</IdEstadoEnvio>
+        <Estado_Envio>EN PROCESAMIENTO</Estado_Envio>
+        <IdDocumentoCliente>R02                 </IdDocumentoCliente>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias39" msdata:rowOrder="38">
+        <Guia>2268443632</Guia>
+        <IdEstadoEnvio>2</IdEstadoEnvio>
+        <Estado_Envio>EN PROCESAMIENTO</Estado_Envio>
+        <IdDocumentoCliente>R11                 </IdDocumentoCliente>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias40" msdata:rowOrder="39">
+        <Guia>2268443629</Guia>
+        <IdEstadoEnvio>2</IdEstadoEnvio>
+        <Estado_Envio>EN PROCESAMIENTO</Estado_Envio>
+        <IdDocumentoCliente>R17                 </IdDocumentoCliente>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias41" msdata:rowOrder="40">
+        <Guia>2268443631</Guia>
+        <IdEstadoEnvio>2</IdEstadoEnvio>
+        <Estado_Envio>EN PROCESAMIENTO</Estado_Envio>
+        <IdDocumentoCliente>R16                 </IdDocumentoCliente>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias42" msdata:rowOrder="41">
+        <Guia>2268443637</Guia>
+        <IdEstadoEnvio>2</IdEstadoEnvio>
+        <Estado_Envio>EN PROCESAMIENTO</Estado_Envio>
+        <IdDocumentoCliente>R15                 </IdDocumentoCliente>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias43" msdata:rowOrder="42">
+        <Guia>2268443626</Guia>
+        <IdEstadoEnvio>2</IdEstadoEnvio>
+        <Estado_Envio>EN PROCESAMIENTO</Estado_Envio>
+        <IdDocumentoCliente>R07                 </IdDocumentoCliente>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias44" msdata:rowOrder="43">
+        <Guia>2268443622</Guia>
+        <IdEstadoEnvio>2</IdEstadoEnvio>
+        <Estado_Envio>EN PROCESAMIENTO</Estado_Envio>
+        <IdDocumentoCliente>R04                 </IdDocumentoCliente>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias45" msdata:rowOrder="44">
+        <Guia>2268443627</Guia>
+        <IdEstadoEnvio>2</IdEstadoEnvio>
+        <Estado_Envio>EN PROCESAMIENTO</Estado_Envio>
+        <IdDocumentoCliente>R10                 </IdDocumentoCliente>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias46" msdata:rowOrder="45">
+        <Guia>2268443624</Guia>
+        <IdEstadoEnvio>2</IdEstadoEnvio>
+        <Estado_Envio>EN PROCESAMIENTO</Estado_Envio>
+        <IdDocumentoCliente>R09                 </IdDocumentoCliente>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias47" msdata:rowOrder="46">
+        <Guia>2268442964</Guia>
+        <Novedad>La guía no ha sido movilizada</Novedad>
+        <IdDocumentoCliente xml:space="preserve">                    </IdDocumentoCliente>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias48" msdata:rowOrder="47">
+        <Guia>2268442142</Guia>
+        <IdEstadoEnvio>2</IdEstadoEnvio>
+        <Estado_Envio>EN PROCESAMIENTO</Estado_Envio>
+        <IdDocumentoCliente xml:space="preserve">                    </IdDocumentoCliente>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias49" msdata:rowOrder="48">
+        <Guia>2268440948</Guia>
+        <Novedad>La guía no ha sido movilizada</Novedad>
+        <IdDocumentoCliente xml:space="preserve">                    </IdDocumentoCliente>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias50" msdata:rowOrder="49">
+        <Guia>729394019</Guia>
+        <Novedad>Guía no encontrada en el sistema de información, por favor comuníquese con Servicio al cliente.</Novedad>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias51" msdata:rowOrder="50">
+        <Guia>2268443646</Guia>
+        <Novedad>La guía no ha sido movilizada</Novedad>
+        <IdDocumentoCliente>R04                 </IdDocumentoCliente>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias52" msdata:rowOrder="51">
+        <Guia>2268443643</Guia>
+        <Novedad>La guía no ha sido movilizada</Novedad>
+        <IdDocumentoCliente>R01                 </IdDocumentoCliente>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias53" msdata:rowOrder="52">
+        <Guia>2267061452</Guia>
+        <Novedad>La guía no ha sido movilizada</Novedad>
+        <IdDocumentoCliente>0                   </IdDocumentoCliente>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias54" msdata:rowOrder="53">
+        <Guia>300001475014</Guia>
+        <Novedad>Guía no encontrada en el sistema de información, por favor comuníquese con Servicio al cliente.</Novedad>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias55" msdata:rowOrder="54">
+        <Guia>2268443650</Guia>
+        <Novedad>La guía no ha sido movilizada</Novedad>
+        <IdDocumentoCliente>R09                 </IdDocumentoCliente>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias56" msdata:rowOrder="55">
+        <Guia>2268443835</Guia>
+        <Novedad>La guía no ha sido movilizada</Novedad>
+        <IdDocumentoCliente>R09                 </IdDocumentoCliente>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias57" msdata:rowOrder="56">
+        <Guia>2268443645</Guia>
+        <Novedad>La guía no ha sido movilizada</Novedad>
+        <IdDocumentoCliente>R03                 </IdDocumentoCliente>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias58" msdata:rowOrder="57">
+        <Guia>2268443858</Guia>
+        <Novedad>La guía no ha sido movilizada</Novedad>
+        <IdDocumentoCliente>R03                 </IdDocumentoCliente>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias59" msdata:rowOrder="58">
+        <Guia>2268443648</Guia>
+        <Novedad>La guía no ha sido movilizada</Novedad>
+        <IdDocumentoCliente>R07                 </IdDocumentoCliente>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias60" msdata:rowOrder="59">
+        <Guia>2268443651</Guia>
+        <Novedad>La guía no ha sido movilizada</Novedad>
+        <IdDocumentoCliente>R10                 </IdDocumentoCliente>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias61" msdata:rowOrder="60">
+        <Guia>300001475015</Guia>
+        <Novedad>Guía no encontrada en el sistema de información, por favor comuníquese con Servicio al cliente.</Novedad>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias62" msdata:rowOrder="61">
+        <Guia>2268443658</Guia>
+        <Novedad>La guía no ha sido movilizada</Novedad>
+        <IdDocumentoCliente>R20                 </IdDocumentoCliente>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias63" msdata:rowOrder="62">
+        <Guia>2267061453</Guia>
+        <Novedad>La guía no ha sido movilizada</Novedad>
+        <IdDocumentoCliente>0                   </IdDocumentoCliente>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias64" msdata:rowOrder="63">
+        <Guia>2267061454</Guia>
+        <Novedad>La guía no ha sido movilizada</Novedad>
+        <IdDocumentoCliente>0                   </IdDocumentoCliente>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias65" msdata:rowOrder="64">
+        <Guia>2268443852</Guia>
+        <Novedad>La guía no ha sido movilizada</Novedad>
+        <IdDocumentoCliente>CE VALLEDUPAR CR 19 </IdDocumentoCliente>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias66" msdata:rowOrder="65">
+        <Guia>2268443848</Guia>
+        <Novedad>La guía no ha sido movilizada</Novedad>
+        <IdDocumentoCliente>CE CALI SANTA MONICA</IdDocumentoCliente>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias67" msdata:rowOrder="66">
+        <Guia>2268443654</Guia>
+        <Novedad>La guía no ha sido movilizada</Novedad>
+        <IdDocumentoCliente>R16                 </IdDocumentoCliente>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias68" msdata:rowOrder="67">
+        <Guia>2268443652</Guia>
+        <Novedad>La guía no ha sido movilizada</Novedad>
+        <IdDocumentoCliente>R11                 </IdDocumentoCliente>
+      </EstadosGuias>
+      <EstadosGuias diffgr:id="EstadosGuias69" msdata:rowOrder="68">
+        <Guia>2268443655</Guia>
+        <Novedad>La guía no ha sido movilizada</Novedad>
+        <IdDocumentoCliente>R18                 </IdDocumentoCliente>
+      </EstadosGuias>
+    </NewDataSet>
+  </diffgr:diffgram>
+</GuiasRespuesta>
