@@ -1,22 +1,29 @@
-﻿using MySql.Data.MySqlClient;
-using ProyectoServientrega.Models;
+﻿/**/
+using MySqlConnector;
 using System.Text.RegularExpressions;
+using Microsoft.Extensions.Configuration;
+using ProyectoServientrega.Models;
 
-namespace ProyectoServientrega.Services
+namespace ProyectoServientregaReport.Services
 {
     public class MySqlService
     {
         private readonly string _connectionString;
 
-        public MySqlService(string connectionString)
+        public MySqlService()
         {
-            _connectionString = connectionString;
+            var configuration = new ConfigurationBuilder()
+                .SetBasePath(Directory.GetCurrentDirectory())
+                .AddJsonFile("appsettings.json", optional: false, reloadOnChange: true)
+                .Build();
+
+            _connectionString = configuration.GetConnectionString("MySqlConnection")
+                ?? throw new Exception("No se encontró la cadena de conexión.");
         }
 
-        public (List<GuiaInfo> guiasValidas, List<GuiaInfo> guiasInvalidas) ObtenerGuias()
+        public List<GuiaInfo> ObtenerGuiasValidasParaAuditoria()
         {
             var guiasValidas = new List<GuiaInfo>();
-            var guiasInvalidas = new List<GuiaInfo>();
 
             try
             {
@@ -24,12 +31,43 @@ namespace ProyectoServientrega.Services
                 conn.Open();
 
                 string sql = @"
-                    SELECT guia, ods, envio, llegada
+              SELECT 
+                    m.guia, 
+                    m.ods, 
+                    m.envio, 
+                    m.llegada
+                FROM 
+                    movimiento m
+                JOIN 
+                    ods o ON m.ods = o.id
+                JOIN (
+                    SELECT 
+                        DATE_SUB(MAX(llegada), INTERVAL 3 DAY) AS umbral_llegada,
+                        DATE_SUB(MAX(envio), INTERVAL 90 DAY) AS umbral_envio
                     FROM movimiento
-                    WHERE tipo IN (0,1)
-                      AND (llegada IS NULL OR llegada = '')
-                      AND envio >= CURDATE() - INTERVAL 30 DAY;
-                ";
+                    WHERE llegada IS NOT NULL 
+                      AND llegada <> ''
+                      AND llegada <= CURDATE()  -- ← solo fechas ""reales""
+                ) AS refs ON 1=1
+                WHERE 
+                    m.tipo IN (0, 1)
+                    AND m.llegada IS NOT NULL 
+                    AND m.llegada <> ''
+                    AND m.llegada >= refs.umbral_llegada
+                    AND (o.revision IS NULL OR o.revision = '')
+                    AND (o.reparacion IS NULL OR o.reparacion = '')
+                    AND m.envio >= refs.umbral_envio
+                    AND o.segmento NOT IN (7, 24, 25, 26, 29, 35, 48, 49, 53, 55, 56, 57, 59, 64);
+                    ";
+                /*
+                  SELECT m.guia, m.ods, m.envio, m.llegada
+                   FROM movimiento m
+                   JOIN ods o ON m.ods  = o.id
+                       WHERE m.tipo IN (0, 1)
+                       AND (m.llegada IS NULL OR m.llegada = '')
+                           AND m.envio >= CURDATE() - INTERVAL 90 DAY
+                             AND o.segmento NOT IN (7, 24, 25, 26, 29, 35, 48, 49, 53, 55, 56, 57, 59, 64);
+               */
 
                 using var cmd = new MySqlCommand(sql, conn);
                 using var reader = cmd.ExecuteReader();
@@ -38,16 +76,14 @@ namespace ProyectoServientrega.Services
                 {
                     var guia = new GuiaInfo
                     {
-                        NumeroGuia = reader["guia"].ToString().Trim(),
-                        OrdenDeServicio = reader["ods"].ToString().Trim(),
-                        FechaEnvio = reader["envio"].ToString().Trim(),
-                        FechaLlegada = reader["llegada"].ToString().Trim()
+                        NumeroGuia = reader["guia"].ToString()?.Trim(),
+                        OrdenDeServicio = reader["ods"].ToString()?.Trim(),
+                        FechaEnvio = reader["envio"].ToString()?.Trim(),
+                        FechaLlegada = reader["llegada"].ToString()?.Trim()
                     };
 
                     if (Regex.IsMatch(guia.NumeroGuia ?? "", @"^\d{9,15}$"))
                         guiasValidas.Add(guia);
-                    else
-                        guiasInvalidas.Add(guia);
                 }
             }
             catch (Exception ex)
@@ -55,36 +91,9 @@ namespace ProyectoServientrega.Services
                 Console.WriteLine($"❌ Error en base de datos: {ex.Message}");
             }
 
-            return (guiasValidas, guiasInvalidas);
+            return guiasValidas;
         }
 
-        public void ActualizarFechaLlegada(string numeroGuia, string fechaEntrega)
-        {
-            try
-            {
-                using var conn = new MySqlConnection(_connectionString);
-                conn.Open();
-
-                string sql = @"
-                    UPDATE movimiento
-                    SET llegada = @fechaEntrega
-                    WHERE guia = @numeroGuia
-                      AND (llegada IS NULL OR llegada = '');
-                ";
-
-                using var cmd = new MySqlCommand(sql, conn);
-                cmd.Parameters.AddWithValue("@fechaEntrega", fechaEntrega);
-                cmd.Parameters.AddWithValue("@numeroGuia", numeroGuia);
-                cmd.ExecuteNonQuery();
-                Console.WriteLine($"✅ Fecha de entrega insertada en la guía {numeroGuia}: {fechaEntrega}");
-            }
-            catch (Exception ex)
-            {
-                Console.WriteLine($"❌ Error actualizando guía {numeroGuia}: {ex.Message}");
-            }
-        }
-
-        // Obtener la ODS asociada a una guía
         public string ObtenerOdsPorGuia(string guia)
         {
             try
@@ -112,7 +121,6 @@ namespace ProyectoServientrega.Services
             }
         }
 
-        // Obtener nombre del segmento a partir del ID de la ODS
         public string ObtenerNombreSegmentoPorOds(string ods)
         {
             try
@@ -141,7 +149,6 @@ namespace ProyectoServientrega.Services
             }
         }
 
-        // Obtener el número real de la ODS desde .numero
         public string ObtenerNumeroOdsPorId(string idOds)
         {
             try
@@ -150,10 +157,10 @@ namespace ProyectoServientrega.Services
                 conn.Open();
 
                 string sql = @"
-                     SELECT numero
-                     FROM ods
-                     WHERE id = @idOds
-                     LIMIT 1;
+                    SELECT numero
+                    FROM ods
+                    WHERE id = @idOds
+                    LIMIT 1;
                 ";
 
                 using var cmd = new MySqlCommand(sql, conn);
@@ -168,6 +175,8 @@ namespace ProyectoServientrega.Services
                 return "Error";
             }
         }
-
     }
 }
+
+
+

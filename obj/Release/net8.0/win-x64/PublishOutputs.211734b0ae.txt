@@ -1,0 +1,3 @@
+C:\Users\jd.torres\Documents\Job\ProyectoServientregaReport\ProyectoServientregaReport\bin\Release\net8.0\win-x64\publish\ConsultaGuiasServientrega.pdb
+C:\Users\jd.torres\Documents\Job\ProyectoServientregaReport\ProyectoServientregaReport\bin\Release\net8.0\win-x64\publish\appsettings.json
+C:\Users\jd.torres\Documents\Job\ProyectoServientregaReport\ProyectoServientregaReport\bin\Release\net8.0\win-x64\publish\ConsultaGuiasServientrega.exe

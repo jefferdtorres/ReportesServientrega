@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("ConsultaGuiasServientrega")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+dc64d9e0ba61dc9e0a594154f2336f06cfea32f2")]
 [assembly: System.Reflection.AssemblyProductAttribute("ConsultaGuiasServientrega")]
 [assembly: System.Reflection.AssemblyTitleAttribute("ConsultaGuiasServientrega")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

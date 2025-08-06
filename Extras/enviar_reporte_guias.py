@@ -8,7 +8,7 @@ archivo_reporte = r"C:\Users\jd.torres\Documents\Job\ProyectoServientregaReport\
 
 
 remitente = "woden.botit@woden.com.co"
-destinatarios = ["osvelasquez@woden.com.co"]
+destinatarios = ["jdtorres@woden.com.co"]
 asunto = "Reporte Estado de guías - Appi Servientrega"
 mensaje = """
 Hola equipo,

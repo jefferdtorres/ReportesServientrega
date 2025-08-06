@@ -1,99 +1,76 @@
-﻿using ProyectoServientrega.Models;
+﻿using Microsoft.Extensions.Configuration;
+using ProyectoServientrega.Models;
 using ProyectoServientrega.Services;
-using Microsoft.Extensions.Configuration;
+using ProyectoServientregaReport.Services;
+using ProyectoServientregaReport.Utils;
 using System.Diagnostics;
 
 class Program
 {
     static async Task Main()
     {
-        Console.WriteLine("Iniciando ejecución...");
-
-        // Cargar configuración desde appsettings.json
-        var builder = new ConfigurationBuilder()
-            .SetBasePath(Directory.GetCurrentDirectory())
-            .AddJsonFile("appsettings.json");
-
-        var config = builder.Build();
-
-        var conexion = config.GetConnectionString("MySqlConnection");
-        var endpoint = config["Servientrega:SoapEndpoint"];
-
-        var dbService = new MySqlService(conexion);
-
-        // Obtener guías desde la base de datos
-        Console.WriteLine("Conectando a base de datos...");
-        var (guiasValidas, guiasInvalidas) = dbService.ObtenerGuias();
-
-        Console.WriteLine($"Guías válidas: {guiasValidas.Count}");
-        Console.WriteLine($"Guías inválidas: {guiasInvalidas.Count}");
-
-        // Exportar guías inválidas a CSV
-        if (guiasInvalidas.Count > 0)
+        try
         {
-            File.WriteAllText("GuiasInvalidas.csv", "Guia,ODS,Envio,Llegada\n");
-            foreach (var g in guiasInvalidas)
-                File.AppendAllText("GuiasInvalidas.csv", $"{g.NumeroGuia},{g.OrdenDeServicio},{g.FechaEnvio},{g.FechaLlegada}\n");
-        }
+            Console.WriteLine("[LOG] Iniciando consulta de guías...");
 
-        // Si no hay guías válidas, se detiene el proceso
-        if (!guiasValidas.Any())
-        {
-            Console.WriteLine("No hay guías válidas para consultar. Terminando ejecución.");
-            return;
-        }
+            // 1. Cargar configuración
+            var config = new ConfigurationBuilder()
+                .SetBasePath(Directory.GetCurrentDirectory())
+                .AddJsonFile("appsettings.json", optional: false)
+                .Build();
 
-        // Ejecutar consulta a API Servientrega
-        Console.WriteLine("Consultando guías válidas en la API de Servientrega...");
-        var api = new ServientregaReportClient(dbService, endpoint);
-        await api.ConsultarGuiasEstado(guiasValidas);
+            string conexion = config.GetConnectionString("MySqlConnection")!;
+            string soapEndpoint = config["Servientrega:SoapEndpoint"]!;
+            string rutaCsv = config["RutaSalidaCsv"]!;
 
-        // Verificar si se generó el archivo de reporte
-        var rutaReporte = Path.Combine(AppDomain.CurrentDomain.BaseDirectory, "Extras", "reporte_estados_guias.csv");
-        if (File.Exists(rutaReporte))
-        {
-            Console.WriteLine("Ejecutando script de envío de correo...");
+            Console.WriteLine($"[CONFIG] Conexion MySQL: {conexion.Substring(0, 30)}...");
+            Console.WriteLine($"[CONFIG] Endpoint SOAP: {soapEndpoint}");
+            Console.WriteLine($"[CONFIG] Ruta salida CSV: {rutaCsv}");
 
-            try
+            // 2. Inicializar servicios
+            var dbService = new MySqlService();
+            var client = new ServientregaClient(soapEndpoint);
+
+            // 3. Extraer guías
+            Console.WriteLine("[LOG] Extrayendo guías desde MySQL...");
+            var guias = dbService.ObtenerGuiasValidasParaAuditoria();
+
+            if (!guias.Any())
             {
-                // Calcular ruta absoluta del script Python desde la raíz del proyecto
-                var rutaScript = Path.Combine(AppDomain.CurrentDomain.BaseDirectory, "Extras", "enviar_reporte_guias.py");
+                Console.WriteLine("[LOG] No hay guías válidas para consultar. Finalizando ejecución.");
+                Console.ReadKey();
+                return;
+            }
 
+            Console.WriteLine($"[LOG] Total guías válidas: {guias.Count}");
 
-                var psi = new ProcessStartInfo
+            // 4. Consultar guías y generar reporte 
+            var detalles = await client.ConsultarGuiasDetalleAsync(guias);
+
+            if (detalles.Any())
+            {
+                var directorio = Path.GetDirectoryName(rutaCsv);
+                if (!Directory.Exists(directorio))
                 {
-                    FileName = "python",
-                    Arguments = $"\"{rutaScript}\"", 
-                    RedirectStandardOutput = true,
-                    RedirectStandardError = true,
-                    UseShellExecute = false
-                };
-
-                using var proceso = Process.Start(psi);
-                string salida = await proceso.StandardOutput.ReadToEndAsync();
-                string errores = await proceso.StandardError.ReadToEndAsync();
-
-                proceso.WaitForExit();
-
-                Console.WriteLine("Resultado Python:\n" + salida);
-                if (!string.IsNullOrWhiteSpace(errores))
-                    Console.WriteLine("Errores del script:\n" + errores);
+                    Console.WriteLine($"[LOG] Directorio no existe, creando: {directorio}");
+                    Directory.CreateDirectory(directorio!);
+                }
+                CsvExporter.GuardarReporteCsv(detalles, rutaCsv);
             }
-            catch (Exception ex)
+            else
             {
-                Console.WriteLine($"Error al ejecutar script Python: {ex.Message}");
+                Console.WriteLine("[LOG] No se generó reporte: la lista de detalles está vacía.");
             }
+
+            Console.WriteLine("[LOG] Proceso finalizado correctamente.");
         }
-        else
+        catch (Exception ex)
         {
-            Console.WriteLine("No se encontró el archivo reporte_guias.csv, no se enviará correo.");
+            Console.WriteLine($"[ERROR] {ex.Message}");
+            Console.WriteLine($"[ERROR STACKTRACE] {ex.StackTrace}");
         }
 
-        Console.WriteLine("Proceso completado.");
+        Console.WriteLine("[LOG] Presiona cualquier tecla para salir...");
         Console.ReadKey();
     }
 }
-
-
-
-
