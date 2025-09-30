@@ -45,12 +45,13 @@ namespace ProyectoServientregaReport.Services
                 JOIN 
                     segmento s ON o.segmento = s.id   -- Traemos el nombre del segmento
                 WHERE 
-                    m.tipo = 0
+                    m.tipo = 1
                     AND m.envio IS NOT NULL
                     AND m.llegada IS NULL
+                    AND o.reparacion IS NOT NULL    
                     AND o.eliminado IS NULL
                     AND m.envio >= DATE_SUB(CURDATE(), INTERVAL 90 DAY) -- Solo últimos 90 días
-                    AND o.segmento NOT IN (7, 9, 24, 25, 26, 29, 35, 48, 49, 53, 55, 56, 57, 59, 64);
+                    AND o.segmento NOT IN (7, 9, 24, 25, 26, 29, 31, 35, 38, 42, 43, 45, 46, 48, 49, 53, 54, 55, 56, 57, 59, 63, 64);
                 ";
 
                 var sw = Stopwatch.StartNew();
