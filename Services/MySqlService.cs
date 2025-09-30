@@ -1,8 +1,7 @@
-﻿/**/
-using MySqlConnector;
-using System.Text.RegularExpressions;
+﻿using MySqlConnector;
 using Microsoft.Extensions.Configuration;
 using ProyectoServientrega.Models;
+using System.Diagnostics;
 
 namespace ProyectoServientregaReport.Services
 {
@@ -21,9 +20,13 @@ namespace ProyectoServientregaReport.Services
                 ?? throw new Exception("No se encontró la cadena de conexión.");
         }
 
-        public List<GuiaInfo> ObtenerGuiasValidasParaAuditoria()
+        /// <summary>
+        /// Obtiene las guías pendientes según el requerimiento:
+        /// movimiento.tipo = 0, movimiento.envio IS NOT NULL, movimiento.llegada IS NULL, ods.reparacion IS NULL
+        /// </summary>
+        public List<GuiaInfo> ObtenerGuiasPendientes()
         {
-            var guiasValidas = new List<GuiaInfo>();
+            var guias = new List<GuiaInfo>();
 
             try
             {
@@ -31,59 +34,40 @@ namespace ProyectoServientregaReport.Services
                 conn.Open();
 
                 string sql = @"
-              SELECT 
-                    m.guia, 
-                    m.ods, 
-                    m.envio, 
-                    m.llegada
+                SELECT 
+                    m.guia,
+                    o.numero AS ods_numero,
+                    s.nombre AS segmento_nombre
                 FROM 
                     movimiento m
                 JOIN 
                     ods o ON m.ods = o.id
-                JOIN (
-                    SELECT 
-                        DATE_SUB(MAX(llegada), INTERVAL 3 DAY) AS umbral_llegada,
-                        DATE_SUB(MAX(envio), INTERVAL 90 DAY) AS umbral_envio
-                    FROM movimiento
-                    WHERE llegada IS NOT NULL 
-                      AND llegada <> ''
-                      AND llegada <= CURDATE()  -- ← solo fechas ""reales""
-                ) AS refs ON 1=1
+                JOIN 
+                    segmento s ON o.segmento = s.id   -- Traemos el nombre del segmento
                 WHERE 
-                    m.tipo IN (0, 1)
-                    AND m.llegada IS NOT NULL 
-                    AND m.llegada <> ''
-                    AND m.llegada >= refs.umbral_llegada
-                    AND (o.revision IS NULL OR o.revision = '')
-                    AND (o.reparacion IS NULL OR o.reparacion = '')
-                    AND m.envio >= refs.umbral_envio
-                    AND o.segmento NOT IN (7, 24, 25, 26, 29, 35, 48, 49, 53, 55, 56, 57, 59, 64);
-                    ";
-                /*
-                  SELECT m.guia, m.ods, m.envio, m.llegada
-                   FROM movimiento m
-                   JOIN ods o ON m.ods  = o.id
-                       WHERE m.tipo IN (0, 1)
-                       AND (m.llegada IS NULL OR m.llegada = '')
-                           AND m.envio >= CURDATE() - INTERVAL 90 DAY
-                             AND o.segmento NOT IN (7, 24, 25, 26, 29, 35, 48, 49, 53, 55, 56, 57, 59, 64);
-               */
+                    m.tipo = 0
+                    AND m.envio IS NOT NULL
+                    AND m.llegada IS NULL
+                    AND o.reparacion IS NULL
+                    AND o.eliminado IS NULL
+                    AND m.envio >= DATE_SUB(CURDATE(), INTERVAL 90 DAY) -- Solo últimos 90 días
+                    AND o.segmento NOT IN (7, 9, 24, 25, 26, 29, 35, 48, 49, 53, 55, 56, 57, 59, 64);
+                ";
 
+                var sw = Stopwatch.StartNew();
                 using var cmd = new MySqlCommand(sql, conn);
                 using var reader = cmd.ExecuteReader();
+                sw.Stop();
+                Console.WriteLine($"⏱ Tiempo de consulta MySQL: {sw.Elapsed.TotalSeconds} segundos");
 
                 while (reader.Read())
                 {
-                    var guia = new GuiaInfo
+                    guias.Add(new GuiaInfo
                     {
                         NumeroGuia = reader["guia"].ToString()?.Trim(),
-                        OrdenDeServicio = reader["ods"].ToString()?.Trim(),
-                        FechaEnvio = reader["envio"].ToString()?.Trim(),
-                        FechaLlegada = reader["llegada"].ToString()?.Trim()
-                    };
-
-                    if (Regex.IsMatch(guia.NumeroGuia ?? "", @"^\d{9,15}$"))
-                        guiasValidas.Add(guia);
+                        OrdenDeServicio = reader["ods_numero"].ToString()?.Trim(),
+                        Segmento = reader["segmento_nombre"].ToString()?.Trim()
+                    });
                 }
             }
             catch (Exception ex)
@@ -91,92 +75,11 @@ namespace ProyectoServientregaReport.Services
                 Console.WriteLine($"❌ Error en base de datos: {ex.Message}");
             }
 
-            return guiasValidas;
-        }
-
-        public string ObtenerOdsPorGuia(string guia)
-        {
-            try
-            {
-                using var conn = new MySqlConnection(_connectionString);
-                conn.Open();
-
-                string sql = @"
-                    SELECT ods
-                    FROM movimiento
-                    WHERE guia = @guia
-                    LIMIT 1;
-                ";
-
-                using var cmd = new MySqlCommand(sql, conn);
-                cmd.Parameters.AddWithValue("@guia", guia);
-
-                var resultado = cmd.ExecuteScalar();
-                return resultado?.ToString() ?? "Sin ODS";
-            }
-            catch (Exception ex)
-            {
-                Console.WriteLine($"❌ Error consultando ODS para guía {guia}: {ex.Message}");
-                return "Error";
-            }
-        }
-
-        public string ObtenerNombreSegmentoPorOds(string ods)
-        {
-            try
-            {
-                using var conn = new MySqlConnection(_connectionString);
-                conn.Open();
-
-                string sql = @"
-                    SELECT s.nombre
-                    FROM ods o
-                    JOIN segmento s ON o.segmento = s.id
-                    WHERE o.id = @ods
-                    LIMIT 1;
-                ";
-
-                using var cmd = new MySqlCommand(sql, conn);
-                cmd.Parameters.AddWithValue("@ods", ods);
-
-                var resultado = cmd.ExecuteScalar();
-                return resultado?.ToString() ?? "Sin segmento";
-            }
-            catch (Exception ex)
-            {
-                Console.WriteLine($"❌ Error consultando segmento para ODS {ods}: {ex.Message}");
-                return "Error";
-            }
-        }
-
-        public string ObtenerNumeroOdsPorId(string idOds)
-        {
-            try
-            {
-                using var conn = new MySqlConnection(_connectionString);
-                conn.Open();
-
-                string sql = @"
-                    SELECT numero
-                    FROM ods
-                    WHERE id = @idOds
-                    LIMIT 1;
-                ";
-
-                using var cmd = new MySqlCommand(sql, conn);
-                cmd.Parameters.AddWithValue("@idOds", idOds);
-
-                var resultado = cmd.ExecuteScalar();
-                return resultado?.ToString() ?? "Sin número ODS";
-            }
-            catch (Exception ex)
-            {
-                Console.WriteLine($"❌ Error consultando número de ODS para id {idOds}: {ex.Message}");
-                return "Error";
-            }
+            return guias;
         }
     }
 }
+
 
 
 

@@ -36,10 +36,11 @@ namespace ProyectoServientrega.Services
 
                     if (detalle != null)
                     {
-                        detalle.OrdenDeServicio = _db.ObtenerOdsPorGuia(guia.NumeroGuia!);
-                        detalle.Segmento = _db.ObtenerNombreSegmentoPorOds(detalle.OrdenDeServicio);
+                        // Asignación directa de ODS y Segmento desde GuiaInfo
+                        detalle.OrdenDeServicio = guia.OrdenDeServicio;
+                        detalle.Segmento = guia.Segmento;
 
-                        lock (resultados) // Protegemos escritura en concurrencia
+                        lock (resultados)
                         {
                             resultados.Add(detalle);
                         }
