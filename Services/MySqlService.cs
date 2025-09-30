@@ -48,7 +48,6 @@ namespace ProyectoServientregaReport.Services
                     m.tipo = 0
                     AND m.envio IS NOT NULL
                     AND m.llegada IS NULL
-                    AND o.reparacion IS NULL
                     AND o.eliminado IS NULL
                     AND m.envio >= DATE_SUB(CURDATE(), INTERVAL 90 DAY) -- Solo últimos 90 días
                     AND o.segmento NOT IN (7, 9, 24, 25, 26, 29, 35, 48, 49, 53, 55, 56, 57, 59, 64);
